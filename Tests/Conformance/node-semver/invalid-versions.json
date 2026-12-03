@@ -1,0 +1,62 @@
+{
+  "source": "invalid-versions.js",
+  "kind": "invalid",
+  "rows": [
+    [
+      "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111.0.0",
+      "too long"
+    ],
+    [
+      "90071992547409910.0.0",
+      "too big"
+    ],
+    [
+      "0.90071992547409910.0",
+      "too big"
+    ],
+    [
+      "0.0.90071992547409910",
+      "too big"
+    ],
+    [
+      "hello, world",
+      "not a version"
+    ],
+    [
+      "hello, world",
+      "even loose, its still junk",
+      true
+    ],
+    [
+      "xyz",
+      "even loose as an opt, same",
+      {
+        "__type": "object",
+        "toString": "[object Object]"
+      }
+    ],
+    [
+      {
+        "__type": "regexp",
+        "source": "a regexp",
+        "flags": ""
+      },
+      "regexp is not a string"
+    ],
+    [
+      {
+        "__type": "regexp",
+        "source": "1.2.3",
+        "flags": ""
+      },
+      "semver-ish regexp is not a string"
+    ],
+    [
+      {
+        "__type": "object",
+        "toString": "1.2.3"
+      },
+      "obj with a tostring is not a string"
+    ]
+  ]
+}
