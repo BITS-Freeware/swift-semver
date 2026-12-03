@@ -1,8 +1,9 @@
 # Status
 
-- **Current milestone:** M0 (skeleton and CI)
-- **Last done:** M0 deliverables built and green locally (2026-12-03).
-- **Next step:** confirm CI is green on `main` for the M0 push, then start M1.
+- **Current milestone:** M1 (versions)
+- **Last done:** M0 complete (2026-12-03): `check.sh` green locally and on CI (ubuntu + macos).
+- **Next step:** M1 — full SemVer parse/serialize/precedence + node-semver valid, invalid,
+  comparison, equality and increment fixtures passing.
 - **Blocked on:** nothing.
 
 ## M0 state
@@ -23,6 +24,7 @@
 
 ## Log
 
+- 2026-12-03: M0 done — CI green on `main` (ubuntu-latest + macos-latest, run 47226418080).
 - 2026-12-03: M0 built locally — library, harness, fixtures, check.sh, CI workflow;
   `check.sh` green. Pushed; awaiting CI on `main`.
 - 2026-12-03: repository set up with README, AGENTS, ROADMAP and STATUS.
