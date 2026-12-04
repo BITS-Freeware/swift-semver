@@ -100,9 +100,20 @@ public struct Version: Sendable {
         }
         if !s.isEmpty { return nil }
 
+        // node-semver rejects any numeric part above Number.MAX_SAFE_INTEGER.
+        if major > Version.maxSafeInteger
+            || minor > Version.maxSafeInteger
+            || patch > Version.maxSafeInteger {
+            return nil
+        }
+
         return Version(major: major, minor: minor, patch: patch,
                        prerelease: prerelease, build: build)
     }
+
+    /// `Number.MAX_SAFE_INTEGER` (2^53 - 1): the largest numeric part node-semver
+    /// accepts for major, minor and patch.
+    static let maxSafeInteger = BigInt(decimalString: "9007199254740991")!
 
     /// Parses a version string, throwing if it is invalid.
     public static func parseThrowing(_ text: String,
