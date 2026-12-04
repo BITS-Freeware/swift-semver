@@ -1,11 +1,13 @@
 # Status
 
 - **Current milestone:** M2 (npm ranges)
-- **Last done:** M1 (versions) complete — all valid, invalid, comparison,
-  equality and increment fixtures pass. Added the `MAX_SAFE_INTEGER` cap on
-  major/minor/patch so the three "too big" invalid cases pass.
-- **Next step:** M2 — port node-semver's range machinery (Comparator, Range,
-  satisfies/gt/lt/intersects) and wire the range fixtures into the harness.
+- **Last done:** M2 range machinery ported and wired — `Comparator`, `Range`,
+  `RangeRe`, `RegexMatch`, `TrimComparatorWhitespace`, `includePrerelease`
+  option and full `Version` comparison operators. Nine range fixtures wired
+  into the harness; 541 range cases now pass (baseline 1981 -> 1440).
+- **Next step:** M2 — keep shrinking the 1440 remaining range failures
+  (range-parse, range-include/exclude, range-intersection,
+  comparator-intersection, version-gt/lt-range, version-not-gt/lt-range).
 - **Blocked on:** nothing.
 
 ## M1 state (done)
@@ -15,17 +17,21 @@
   `VersionIncrement` (bump/truncate/increment).
 - `scripts/check.sh`: `swift build --build-tests` + `swift test`.
 - `.github/workflows/ci.yml`: runs `check.sh` on `ubuntu-latest` and `macos-latest`.
-- `Tests/Conformance/expected-failures.txt`: 1981 listed failures (all range M2/M3).
-  List only shrinks.
-- Local: `check.sh` passes; 2241 conformance cases, 1981 expected, 260 passing.
+- `Tests/Conformance/expected-failures.txt`: range failures only (list only
+  shrinks; now 1440).
+- Local: `check.sh` passes; 2241 conformance cases, 1440 expected, 801 passing.
 
 ## M2 state
 
-- Not started. Plan: port `Comparator`, `Range`, `satisfies`, `gt`, `lt`,
-  `intersects` from node-semver (scratch copy at the external drive). Wire the
-  range fixtures (range-parse, range-include/exclude, range-intersection,
-  comparator-intersection, version-gt/lt-range, version-not-gt/lt-range) into
-  `Conformance.evaluate`.
+- Range machinery ported: `Comparator`, `Range`, `RangeRe`, `RegexMatch`,
+  `TrimComparatorWhitespace` (safe `charAt` accessor mirrors JS `undefined`
+  out-of-bounds reads). `ParseOptions.includePrerelease` added; `Version`
+  gained `>`, `<=`, `>=`.
+- Nine range fixtures wired into `Conformance.evaluate`.
+- `ConformanceTests.testRegenerateBaseline` (gated behind `SEMVER_REGENERATE=1`,
+  path via `SEMVER_BASELINE_PATH`) re-derives the baseline and aborts if it
+  would grow.
+- Local: `check.sh` passes; 2241 conformance cases, 1440 expected, 801 passing.
 
 ## Needs the Maintainer
 
@@ -33,6 +39,9 @@
 
 ## Log
 
+- 2026-12-04: M2 range machinery ported and wired (Comparator, Range, RangeRe,
+  RegexMatch, TrimComparatorWhitespace); 541 range cases pass (baseline
+  1981 -> 1440, 801 passing). Added regenerate test. Pushed e2a066a, 7f93f4c.
 - 2026-12-04: M1 done — `MAX_SAFE_INTEGER` cap on numeric parts; all 3 "too big"
   invalid cases pass (260 passing / 1981 expected, all range). Pushed c88e296.
 - 2026-12-03: M1 increment — fixed prerelease identifier guard (empty string = absent);
