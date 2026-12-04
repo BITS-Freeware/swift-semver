@@ -8,16 +8,6 @@
 invalid-versions.json:1	unclassified
 invalid-versions.json:2	unclassified
 invalid-versions.json:3	unclassified
-increments.json:3	unclassified
-increments.json:28	unclassified
-increments.json:29	unclassified
-increments.json:50	unclassified
-increments.json:75	unclassified
-increments.json:76	unclassified
-increments.json:92	unclassified
-increments.json:108	unclassified
-increments.json:109	unclassified
-increments.json:112	unclassified
 range-parse.json:0	unclassified
 range-parse.json:1	unclassified
 range-parse.json:2	unclassified

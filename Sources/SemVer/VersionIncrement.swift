@@ -19,13 +19,14 @@ public enum IdentifierBase: Sendable, Hashable {
     /// A string (coerced with `Number`).
     case string(String)
 
-    /// JavaScript `Number(identifierBase)`, as `nil` for `NaN`.
-    var numberValue: Int? {
+    /// JavaScript `Number(identifierBase) ? 1 : 0` — the numeric base used when
+    /// starting a new prerelease. Always 0 or 1.
+    var baseValue: Int {
         switch self {
-        case .absent: return nil
+        case .absent: return 0
         case .jsFalse: return 0
-        case .number(let n): return n
-        case .string(let s): return Int(s)
+        case .number(let n): return n != 0 ? 1 : 0
+        case .string(let s): return Int(s) != 0 ? 1 : 0
         }
     }
 
@@ -99,12 +100,14 @@ extension Version {
         var patch = self.patch
         var pre = self.prerelease
 
-        // node-semver's `inc` guard for `pre*` releases.
+        // node-semver's `inc` guard for `pre*` releases. In JavaScript an
+        // empty-string identifier is falsy, so `""` is treated as absent.
         if type.hasPrefix("pre") {
-            if identifier == nil && identifierBase.isFalse {
+            let idPresent = identifier.map { !$0.isEmpty } ?? false
+            if !idPresent && identifierBase.isFalse {
                 return nil
             }
-            if let id = identifier {
+            if let id = identifier, !id.isEmpty {
                 guard Self.isValidPrereleaseIdentifier(id, loose: loose) else {
                     return nil
                 }
@@ -201,7 +204,8 @@ extension Version {
                                _ patch: inout BigInt, _ pre: inout [String],
                                identifier: String?,
                                identifierBase: IdentifierBase) -> Version? {
-        let base = identifierBase.numberValue ?? 0
+        // `const base = Number(identifierBase) ? 1 : 0` — always 0 or 1.
+        let base = identifierBase.baseValue
 
         if pre.isEmpty {
             pre = [String(base)]
@@ -216,21 +220,28 @@ extension Version {
             }
             if i == -1 {
                 // Didn't increment anything.
-                if identifier == pre.joined(separator: ".") && identifierBase.isFalse {
+                if let id = identifier, !id.isEmpty,
+                   id == pre.joined(separator: "."), identifierBase.isFalse {
                     return nil
                 }
                 pre.append(String(base))
             }
         }
 
-        if let id = identifier {
+        // In JavaScript `if (identifier)` is falsy for `""`, so an empty
+        // identifier is treated as absent.
+        if let id = identifier, !id.isEmpty {
             var newPre = [id, String(base)]
             if identifierBase.isFalse {
                 newPre = [id]
             }
-            if compareIdentifiers(pre.first ?? "", id) == 0 {
-                if let second = pre.count > 1 ? pre[1] : nil,
-                   !isNumericIdentifier(second) {
+            if isPrereleaseIdentifier(pre, id) {
+                // `const prereleaseBase = this.prerelease[identifier.split('.').length]`
+                let idx = id.split(separator: ".").count
+                let prereleaseBase = idx < pre.count ? pre[idx] : nil
+                // `isNaN(prereleaseBase)` — true when the identifier at that
+                // position is not numeric (or absent).
+                if prereleaseBase.map(isNumericIdentifier) != true {
                     pre = newPre
                 }
             } else {
@@ -238,6 +249,18 @@ extension Version {
             }
         }
         return Version(major: major, minor: minor, patch: patch, prerelease: pre)
+    }
+
+    /// node-semver's `isPrereleaseIdentifier(prerelease, identifier)`: true when
+    /// the identifier's dot-separated parts are a prefix of the current
+    /// prerelease identifiers (compared per SemVer 11.4).
+    private static func isPrereleaseIdentifier(_ prerelease: [String], _ identifier: String) -> Bool {
+        let ids = identifier.split(separator: ".", omittingEmptySubsequences: false).map(String.init)
+        if ids.count > prerelease.count { return false }
+        for i in 0..<ids.count {
+            if compareIdentifiers(prerelease[i], ids[i]) != 0 { return false }
+        }
+        return true
     }
 
     /// True if `s` is a valid prerelease identifier string (a single

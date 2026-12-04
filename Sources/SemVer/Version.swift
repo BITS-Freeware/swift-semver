@@ -79,14 +79,23 @@ public struct Version: Sendable {
         var prerelease: [String] = []
         var build: [String] = []
 
+        // Prerelease: strict requires a leading `-`; loose allows the hyphen to
+        // be omitted (node-semver's PRERELEASELOOSE uses `-?`), so `1.2.3tag`
+        // parses as `1.2.3-tag` in loose mode.
         if s.hasPrefix("-") {
             s = s.dropFirst()
-            guard let pre = parseDotIdentifiers(&s, stopAt: "+") else { return nil }
+            guard let pre = parseDotIdentifiers(&s, stopAt: "+", loose: options.loose) else { return nil }
+            prerelease = pre
+        } else if options.loose,
+                  let ch = s.first,
+                  ch.isLetter || ch.isNumber,
+                  ch.isASCII {
+            guard let pre = parseDotIdentifiers(&s, stopAt: "+", loose: true) else { return nil }
             prerelease = pre
         }
         if s.hasPrefix("+") {
             s = s.dropFirst()
-            guard let b = parseDotIdentifiers(&s, stopAt: nil) else { return nil }
+            guard let b = parseDotIdentifiers(&s, stopAt: nil, loose: options.loose) else { return nil }
             build = b
         }
         if !s.isEmpty { return nil }
@@ -231,7 +240,7 @@ private func parseNumeric(_ s: inout Substring, loose: Bool) -> BigInt? {
     return BigInt(decimalString: String(digits))
 }
 
-private func parseDotIdentifiers(_ s: inout Substring, stopAt: Character?) -> [String]? {
+private func parseDotIdentifiers(_ s: inout Substring, stopAt: Character?, loose: Bool) -> [String]? {
     var ids: [String] = []
     var current = Substring()
     while true {
@@ -253,11 +262,15 @@ private func parseDotIdentifiers(_ s: inout Substring, stopAt: Character?) -> [S
     }
     guard !current.isEmpty else { return nil }
     ids.append(String(current))
-    // A numeric identifier must not have a leading zero.
-    for id in ids {
-        if let n = BigInt(decimalString: id), n.isZero == false,
-           id.count > 1, id.first == "0" {
-            return nil
+    // A numeric identifier must not have a leading zero in strict mode
+    // (node-semver's NUMERICIDENTIFIER is `0|[1-9]\d*`). Loose mode uses
+    // NUMERICIDENTIFIERLOOSE (`\d+`), which allows leading zeros.
+    if !loose {
+        for id in ids {
+            if let n = BigInt(decimalString: id), n.isZero == false,
+               id.count > 1, id.first == "0" {
+                return nil
+            }
         }
     }
     return ids
