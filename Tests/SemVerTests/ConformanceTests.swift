@@ -241,7 +241,7 @@ enum Conformance {
     // MARK: - Range kinds
 
     /// node-semver `parseOptions`: a non-object (e.g. `true`) means loose.
-    private static func parseOptions(_ any: Any) -> ParseOptions {
+    static func parseOptions(_ any: Any) -> ParseOptions {
         if let dict = any as? [String: Any] {
             let loose = (dict["loose"] as? Bool) == true
             let includePrerelease = (dict["includePrerelease"] as? Bool) == true
@@ -263,14 +263,18 @@ enum Conformance {
         }
         guard let expText = expect as? String else { return false }
         guard let r = Range(range, options: options) else { return false }
-        // `parsed.range` is the formatted string; node compares it to expect.
-        guard r.formatted == expText else { return false }
-        // Parsing both must yield the same result.
+        // The fixture's canonical column is validRange(range, options), which
+        // returns `new Range(range, options).range || '*'` — i.e. `*` for the
+        // any-range, whose `.range` is `''`. Apply that normalization.
+        let canonical = r.formatted.isEmpty ? "*" : r.formatted
+        guard canonical == expText else { return false }
+        // Parsing the canonical text must yield the same canonical result.
         guard let r2 = Range(expText, options: ParseOptions(loose: options.loose,
                                                             includePrerelease: r.includePrerelease)) else {
             return false
         }
-        return r2.formatted == r.formatted
+        let canonical2 = r2.formatted.isEmpty ? "*" : r2.formatted
+        return canonical2 == canonical
     }
 
     private static func evalRangeInclude(_ row: [Any]) -> Bool {

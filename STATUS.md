@@ -1,13 +1,12 @@
 # Status
 
 - **Current milestone:** M2 (npm ranges)
-- **Last done:** M2 range machinery ported and wired — `Comparator`, `Range`,
-  `RangeRe`, `RegexMatch`, `TrimComparatorWhitespace`, `includePrerelease`
-  option and full `Version` comparison operators. Nine range fixtures wired
-  into the harness; 541 range cases now pass (baseline 1981 -> 1440).
-- **Next step:** M2 — keep shrinking the 1440 remaining range failures
-  (range-parse, range-include/exclude, range-intersection,
-  comparator-intersection, version-gt/lt-range, version-not-gt/lt-range).
+- **Last done:** M2 hyphen-range fix — `hyphenReplace` now reconstructs
+  from/to from component groups (Swift HYPHENRANGE inlines XRANGEPLAIN, so
+  there is no full-match group). Baseline 1440 -> 45 (2196 passing).
+- **Next step:** M2 — keep shrinking the 45 remaining range failures
+  (range-parse 20, range-include 10, range-intersection 6,
+  version-not-lt-range 5, range-exclude 4).
 - **Blocked on:** nothing.
 
 ## M1 state (done)
@@ -31,7 +30,10 @@
 - `ConformanceTests.testRegenerateBaseline` (gated behind `SEMVER_REGENERATE=1`,
   path via `SEMVER_BASELINE_PATH`) re-derives the baseline and aborts if it
   would grow.
-- Local: `check.sh` passes; 2241 conformance cases, 1440 expected, 801 passing.
+- Hyphen ranges: `hyphenReplace` reconstructs from/to from component groups
+  (fM=0 fm=1 fp=2 fpr=3 | tM=10 tm=11 tp=12 tpr=13) because the Swift
+  HYPHENRANGE inlines XRANGEPLAIN without node-semver's outer capture groups.
+- Local: `check.sh` passes; 2241 conformance cases, 45 expected, 2196 passing.
 
 ## Needs the Maintainer
 
@@ -39,6 +41,9 @@
 
 ## Log
 
+- 2026-12-04: M2 hyphen-range fix — `hyphenReplace` reconstructs from/to from
+  component groups; baseline 1440 -> 45 (2196 passing). Removed temp
+  probe/diag tests. Pushed.
 - 2026-12-04: M2 range machinery ported and wired (Comparator, Range, RangeRe,
   RegexMatch, TrimComparatorWhitespace); 541 range cases pass (baseline
   1981 -> 1440, 801 passing). Added regenerate test. Pushed e2a066a, 7f93f4c.

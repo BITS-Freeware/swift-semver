@@ -222,13 +222,14 @@ extension Range {
         }
 
         // Split into comparators, expand each, then re-split on whitespace.
+        // `components(separatedBy:)` (unlike `split`) yields `[""]` for an
+        // empty string, matching node-semver's `"".split(/\s+/)` → `[""]`,
+        // so the any-range (`*`, `x`, ``) reduces to a single empty comparator.
         let rangeList = range
-            .split(separator: " ")
-            .map { String($0) }
+            .components(separatedBy: " ")
             .map { Range.parseComparator($0, loose: loose, includePrerelease: includePrerelease) }
             .joined(separator: " ")
-            .split(separator: " ")
-            .map { String($0) }
+            .components(separatedBy: " ")
             .map { Range.replaceGTE0($0, includePrerelease: includePrerelease) }
 
         var filtered = rangeList
@@ -427,9 +428,21 @@ extension Range {
 
     // `1.2 - 3.4.5` => `>=1.2.0 <=3.4.5`, etc.
     static func hyphenReplace(_ g: [String?], includePrerelease: Bool) -> String {
-        let from = g[0], fM = g[1], fm = g[2], fp = g[3], fpr = g[4]
-        let to = g[6], tM = g[7], tm = g[8], tp = g[9], tpr = g[10]
+        // The Swift HYPHENRANGE inlines XRANGEPLAIN without the outer capture
+        // groups node-semver has, so there is no "full from" / "full to" group.
+        // 0-based indices: fM=0 fm=1 fp=2 fpr=3 fb=9 | tM=10 tm=11 tp=12 tpr=13 tb=19
+        let fM = g[0], fm = g[1], fp = g[2], fpr = g[3]
+        let tM = g[10], tm = g[11], tp = g[12], tpr = g[13]
         let incPr = includePrerelease ? "-0" : ""
+
+        // Reconstruct the full from/to strings from components.
+        func full(_ M: String?, _ m: String?, _ p: String?, _ pr: String?) -> String {
+            var s = "\(M ?? "0").\(m ?? "0").\(p ?? "0")"
+            if let pr = pr { s += "-\(pr)" }
+            return s
+        }
+        let from = full(fM, fm, fp, fpr)
+        let to = full(tM, tm, tp, tpr)
 
         var fromStr: String
         if isX(fM) {
@@ -439,9 +452,9 @@ extension Range {
         } else if isX(fp) {
             fromStr = ">=\(fM!).\(fm!).0\(incPr)"
         } else if fpr != nil {
-            fromStr = ">=\(from!)"
+            fromStr = ">=\(from)"
         } else {
-            fromStr = ">=\(from!)\(incPr)"
+            fromStr = ">=\(from)\(incPr)"
         }
 
         var toStr: String
@@ -456,7 +469,7 @@ extension Range {
         } else if includePrerelease {
             toStr = "<\(tM!).\(tm!).\(Int(tp!)! + 1)-0"
         } else {
-            toStr = "<=\(to!)"
+            toStr = "<=\(to)"
         }
 
         return "\(fromStr) \(toStr)".trimmingCharacters(in: .whitespacesAndNewlines)
