@@ -139,15 +139,46 @@ enum Conformance {
             return false
         }
         let expected = row[2]
-        let loose = (row.count >= 4 && (row[3] as? Bool) == true)
-        let identifier = row.count >= 5 ? (row[4] as? String) : nil
-        let identifierBase = row.count >= 6 ? (row[5] as? String) : nil
+        // node-semver's `functions/inc.js` wrapper: if `options` (row[3]) is a
+        // string, it is actually the `identifier` argument and `options`
+        // defaults to strict. Otherwise `options` is the loose flag.
+        var identifier: String? = nil
+        var loose = false
+        if row.count >= 4 {
+            if let s = row[3] as? String {
+                identifier = s
+            } else {
+                loose = (row[3] as? Bool) == true
+            }
+        }
+        // The explicit `identifier` (row[4]) overrides the shifted one.
+        if row.count >= 5, let s = row[4] as? String {
+            identifier = s
+        }
+        // `identifierBase` (row[5]) keeps its real type: null/undefined,
+        // false, a number, or a string.
+        var identifierBase = IdentifierBase.absent
+        if row.count >= 6 {
+            switch row[5] {
+            case is NSNull:
+                identifierBase = .absent
+            case let b as Bool:
+                identifierBase = b ? .number(1) : .jsFalse
+            case let n as Int:
+                identifierBase = .number(n)
+            case let s as String:
+                identifierBase = .string(s)
+            default:
+                identifierBase = .absent
+            }
+        }
         guard let v = Version.parse(text, options: loose ? .loose : .strict) else {
             // An unparseable input must yield a null result.
             return isNil(expected)
         }
         guard let result = v.increment(inc, identifier: identifier,
-                                       identifierBase: identifierBase) else {
+                                       identifierBase: identifierBase,
+                                       loose: loose) else {
             return isNil(expected)
         }
         guard let expText = expected as? String else { return false }

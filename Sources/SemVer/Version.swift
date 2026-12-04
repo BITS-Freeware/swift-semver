@@ -196,7 +196,7 @@ private func comparePrereleaseIdentifiers(_ a: [String], _ b: [String]) -> Int {
     return 0
 }
 
-private func isNumericIdentifier(_ s: String) -> Bool {
+func isNumericIdentifier(_ s: String) -> Bool {
     !s.isEmpty && s.allSatisfy { $0.isNumber && $0.isASCII }
 }
 

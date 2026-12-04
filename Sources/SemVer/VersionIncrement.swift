@@ -1,10 +1,40 @@
 // VersionIncrement.swift
 //
 // Increment and truncate operations on `Version`, matching node-semver's
-// `inc` and `truncate` for the release types. Prerelease/identifier semantics
-// are completed in a later milestone.
+// `inc` and `truncate` exactly.
 
 import Foundation
+
+/// The `identifierBase` argument to `Version.increment`, mirroring the
+/// JavaScript value node-semver passes to `inc`. It drives the numeric base
+/// used when starting a new prerelease (`Number(identifierBase) ? 1 : 0`) and
+/// the `identifierBase === false` guards.
+public enum IdentifierBase: Sendable, Hashable {
+    /// `null` / `undefined` (JavaScript `NaN` when coerced).
+    case absent
+    /// JavaScript `false`.
+    case jsFalse
+    /// A number (coerced with `Number`).
+    case number(Int)
+    /// A string (coerced with `Number`).
+    case string(String)
+
+    /// JavaScript `Number(identifierBase)`, as `nil` for `NaN`.
+    var numberValue: Int? {
+        switch self {
+        case .absent: return nil
+        case .jsFalse: return 0
+        case .number(let n): return n
+        case .string(let s): return Int(s)
+        }
+    }
+
+    /// JavaScript `identifierBase === false`.
+    var isFalse: Bool {
+        if case .jsFalse = self { return true }
+        return false
+    }
+}
 
 extension Version {
     // MARK: - Increments
@@ -24,45 +54,14 @@ extension Version {
         Version(major: major, minor: minor, patch: patch.adding(1))
     }
 
-    /// The next prerelease of the same major.
-    public func bumpPreMajor(identifier: String? = nil) -> Version {
-        Version(major: major.adding(1), minor: BigInt(), patch: BigInt(),
-                prerelease: [identifier ?? "0"])
-    }
-
-    /// The next prerelease of the same minor.
-    public func bumpPreMinor(identifier: String? = nil) -> Version {
-        Version(major: major, minor: minor.adding(1), patch: BigInt(),
-                prerelease: [identifier ?? "0"])
-    }
-
-    /// The next prerelease of the same patch.
-    public func bumpPrePatch(identifier: String? = nil) -> Version {
-        Version(major: major, minor: minor, patch: patch,
-                prerelease: [identifier ?? "0"])
-    }
-
-    /// The next prerelease of this version. If the version has a numeric
-    /// prerelease identifier, it is incremented; otherwise a `0` identifier is
-    /// appended. If the version has no prerelease, `0` is added.
+    /// The next prerelease of this version (the `pre` increment). If the version
+    /// has a numeric prerelease identifier it is incremented; otherwise a `0`
+    /// identifier is appended. If the version has no prerelease, `0` is added.
+    /// Build metadata is dropped, matching node-semver's `inc`.
     public func bumpPrerelease(identifier: String? = nil,
-                               identifierBase: String? = nil) -> Version {
-        if let id = identifier {
-            // Start a new prerelease with the given identifier.
-            return Version(major: major, minor: minor, patch: patch,
-                           prerelease: [id])
-        }
-        if prerelease.isEmpty {
-            return Version(major: major, minor: minor, patch: patch,
-                           prerelease: ["0"])
-        }
-        var pre = prerelease
-        if let last = pre.last, let n = BigInt(decimalString: last) {
-            pre[pre.count - 1] = n.adding(1).description
-        } else {
-            pre.append("0")
-        }
-        return Version(major: major, minor: minor, patch: patch, prerelease: pre)
+                               identifierBase: IdentifierBase = .absent) -> Version {
+        increment("pre", identifier: identifier, identifierBase: identifierBase)
+            ?? self
     }
 
     /// Truncates the version to the given release type, dropping prerelease and
@@ -86,50 +85,215 @@ extension Version {
     }
 
     /// The next version for the given increment type, matching node-semver's
-    /// `inc` for the release types. `identifier` starts a new prerelease
-    /// identifier; `identifierBase` is the base for a numeric prerelease
-    /// increment. Returns `nil` for an unknown type or an invalid identifier.
+    /// `inc` exactly. `identifier` starts a new prerelease identifier;
+    /// `identifierBase` is the base for a numeric prerelease increment.
+    /// Returns `nil` for an unknown type, an invalid identifier, or an
+    /// increment that node-semver rejects (e.g. `release` on a non-prerelease,
+    /// or `pre*` with no identifier and `identifierBase == false`).
     public func increment(_ type: String,
                           identifier: String? = nil,
-                          identifierBase: String? = nil) -> Version? {
-        // An invalid identifier (empty or containing a non-identifier char)
-        // makes the increment fail, matching node-semver.
-        if let id = identifier, !id.isEmpty, !isValidIdentifier(id) {
-            return nil
+                          identifierBase: IdentifierBase = .absent,
+                          loose: Bool = false) -> Version? {
+        var major = self.major
+        var minor = self.minor
+        var patch = self.patch
+        var pre = self.prerelease
+
+        // node-semver's `inc` guard for `pre*` releases.
+        if type.hasPrefix("pre") {
+            if identifier == nil && identifierBase.isFalse {
+                return nil
+            }
+            if let id = identifier {
+                guard Self.isValidPrereleaseIdentifier(id, loose: loose) else {
+                    return nil
+                }
+            }
         }
+
         switch type {
-        case "major":
-            return Version(major: major.adding(1), minor: BigInt(), patch: BigInt())
-        case "minor":
-            return Version(major: major, minor: minor.adding(1), patch: BigInt())
-        case "patch":
-            return Version(major: major, minor: minor, patch: patch.adding(1))
         case "premajor":
-            return Version(major: major.adding(1), minor: BigInt(), patch: BigInt(),
-                           prerelease: [identifier ?? "0"])
+            pre = []
+            patch = BigInt()
+            minor = BigInt()
+            major = major.adding(1)
+            guard let r = Self.incPre(&major, &minor, &patch, &pre,
+                                      identifier: identifier,
+                                      identifierBase: identifierBase) else {
+                return nil
+            }
+            return r
+
         case "preminor":
-            return Version(major: major, minor: minor.adding(1), patch: BigInt(),
-                           prerelease: [identifier ?? "0"])
+            pre = []
+            patch = BigInt()
+            minor = minor.adding(1)
+            guard let r = Self.incPre(&major, &minor, &patch, &pre,
+                                      identifier: identifier,
+                                      identifierBase: identifierBase) else {
+                return nil
+            }
+            return r
+
         case "prepatch":
-            return Version(major: major, minor: minor, patch: patch.adding(1),
-                           prerelease: [identifier ?? "0"])
+            pre = []
+            if pre.isEmpty { patch = patch.adding(1) }
+            guard let r = Self.incPre(&major, &minor, &patch, &pre,
+                                      identifier: identifier,
+                                      identifierBase: identifierBase) else {
+                return nil
+            }
+            return r
+
         case "prerelease":
-            return bumpPrerelease(identifier: identifier,
-                                   identifierBase: identifierBase)
+            if pre.isEmpty { patch = patch.adding(1) }
+            guard let r = Self.incPre(&major, &minor, &patch, &pre,
+                                      identifier: identifier,
+                                      identifierBase: identifierBase) else {
+                return nil
+            }
+            return r
+
+        case "release":
+            if pre.isEmpty { return nil }
+            pre = []
+            return Version(major: major, minor: minor, patch: patch)
+
+        case "major":
+            if !minor.isZero || !patch.isZero || pre.isEmpty {
+                major = major.adding(1)
+            }
+            minor = BigInt()
+            patch = BigInt()
+            pre = []
+            return Version(major: major, minor: minor, patch: patch)
+
+        case "minor":
+            if !patch.isZero || pre.isEmpty {
+                minor = minor.adding(1)
+            }
+            patch = BigInt()
+            pre = []
+            return Version(major: major, minor: minor, patch: patch)
+
+        case "patch":
+            if pre.isEmpty { patch = patch.adding(1) }
+            pre = []
+            return Version(major: major, minor: minor, patch: patch)
+
+        case "pre":
+            guard let r = Self.incPre(&major, &minor, &patch, &pre,
+                                      identifier: identifier,
+                                      identifierBase: identifierBase) else {
+                return nil
+            }
+            return r
+
         default:
             return nil
         }
     }
+
+    /// The `pre` branch of node-semver's `inc`, operating on the mutable
+    /// version fields. Returns the resulting version, or `nil` if node-semver
+    /// would throw (the "identifier already exists" case).
+    private static func incPre(_ major: inout BigInt, _ minor: inout BigInt,
+                               _ patch: inout BigInt, _ pre: inout [String],
+                               identifier: String?,
+                               identifierBase: IdentifierBase) -> Version? {
+        let base = identifierBase.numberValue ?? 0
+
+        if pre.isEmpty {
+            pre = [String(base)]
+        } else {
+            var i = pre.count - 1
+            while i >= 0 {
+                if isNumericIdentifier(pre[i]) {
+                    pre[i] = BigInt(decimalString: pre[i])!.adding(1).description
+                    i = -2
+                }
+                i -= 1
+            }
+            if i == -1 {
+                // Didn't increment anything.
+                if identifier == pre.joined(separator: ".") && identifierBase.isFalse {
+                    return nil
+                }
+                pre.append(String(base))
+            }
+        }
+
+        if let id = identifier {
+            var newPre = [id, String(base)]
+            if identifierBase.isFalse {
+                newPre = [id]
+            }
+            if compareIdentifiers(pre.first ?? "", id) == 0 {
+                if let second = pre.count > 1 ? pre[1] : nil,
+                   !isNumericIdentifier(second) {
+                    pre = newPre
+                }
+            } else {
+                pre = newPre
+            }
+        }
+        return Version(major: major, minor: minor, patch: patch, prerelease: pre)
+    }
+
+    /// True if `s` is a valid prerelease identifier string (a single
+    /// dot-separated identifier list) under the given mode, matching
+    /// node-semver's `-identifier` regex check.
+    static func isValidPrereleaseIdentifier(_ s: String, loose: Bool) -> Bool {
+        // The identifier must be non-empty and, with a leading `-`, form a
+        // valid prerelease: one or more dot-separated identifiers, each a
+        // numeric identifier (0 or no leading zero) or a non-numeric
+        // identifier (digits then a letter/hyphen, then alphanumerics/hyphens).
+        guard !s.isEmpty else { return false }
+        for part in s.split(separator: ".", omittingEmptySubsequences: false) {
+            if !isValidSingleIdentifier(String(part), loose: loose) {
+                return false
+            }
+        }
+        return true
+    }
+
+    /// True if `s` is a single valid prerelease identifier.
+    private static func isValidSingleIdentifier(_ s: String, loose: Bool) -> Bool {
+        guard !s.isEmpty else { return false }
+        // Numeric identifier: "0" or a non-zero digit followed by digits.
+        // Loose: any run of digits.
+        if s.allSatisfy({ $0.isNumber && $0.isASCII }) {
+            if loose { return true }
+            return s == "0" || (s.first! != "0")
+        }
+        // Non-numeric identifier: zero or more digits, then a letter or hyphen,
+        // then zero or more letters/digits/hyphens.
+        var i = s.startIndex
+        while i < s.endIndex, s[i].isNumber && s[i].isASCII { i = s.index(after: i) }
+        guard i < s.endIndex else { return false } // all digits -> numeric
+        let c = s[i]
+        guard c.isLetter && c.isASCII || c == "-" else { return false }
+        i = s.index(after: i)
+        while i < s.endIndex {
+            let d = s[i]
+            guard (d.isLetter && d.isASCII) || (d.isNumber && d.isASCII) || d == "-" else {
+                return false
+            }
+            i = s.index(after: i)
+        }
+        return true
+    }
 }
 
-/// True if `s` is a valid dot-separated prerelease/build identifier string
-/// (each identifier is non-empty and uses only alphanumerics or hyphens).
-private func isValidIdentifier(_ s: String) -> Bool {
-    for part in s.split(separator: ".") {
-        guard !part.isEmpty else { return false }
-        for ch in part {
-            if !(ch.isLetter || ch.isNumber || ch == "-") { return false }
-        }
+/// Compares two prerelease identifiers per SemVer 2.0.0 section 11.4.
+/// Numeric identifiers compare numerically and rank below non-numeric ones.
+func compareIdentifiers(_ a: String, _ b: String) -> Int {
+    let aNum = isNumericIdentifier(a), bNum = isNumericIdentifier(b)
+    if aNum && bNum {
+        return BigInt(decimalString: a)!.compare(BigInt(decimalString: b)!)
     }
-    return true
+    if aNum && !bNum { return -1 }
+    if !aNum && bNum { return 1 }
+    if a != b { return a < b ? -1 : 1 }
+    return 0
 }
