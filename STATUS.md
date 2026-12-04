@@ -1,12 +1,11 @@
 # Status
 
 - **Current milestone:** M2 (npm ranges)
-- **Last done:** M2 hyphen-range fix — `hyphenReplace` now reconstructs
-  from/to from component groups (Swift HYPHENRANGE inlines XRANGEPLAIN, so
-  there is no full-match group). Baseline 1440 -> 45 (2196 passing).
-- **Next step:** M2 — keep shrinking the 45 remaining range failures
-  (range-parse 20, range-include 10, range-intersection 6,
-  version-not-lt-range 5, range-exclude 4).
+- **Last done:** M2 — any-comparator fix (Comparator.test true for empty value);
+  baseline 45 -> 24 (2217 passing). Hyphen-range fix (1440 -> 45) before that.
+- **Next step:** M2 — keep shrinking the 24 remaining range failures
+  (range-parse 20, range-exclude 4; range-include/intersection/version-not-lt
+  all clear).
 - **Blocked on:** nothing.
 
 ## M1 state (done)
@@ -33,7 +32,7 @@
 - Hyphen ranges: `hyphenReplace` reconstructs from/to from component groups
   (fM=0 fm=1 fp=2 fpr=3 | tM=10 tm=11 tp=12 tpr=13) because the Swift
   HYPHENRANGE inlines XRANGEPLAIN without node-semver's outer capture groups.
-- Local: `check.sh` passes; 2241 conformance cases, 45 expected, 2196 passing.
+- Local: `check.sh` passes; 2241 conformance cases, 24 expected, 2217 passing.
 
 ## Needs the Maintainer
 
@@ -41,9 +40,9 @@
 
 ## Log
 
+- 2026-12-04: M2 any-comparator fix — Comparator.test returns true for empty value; baseline 45 -> 24. Pushed.
 - 2026-12-04: M2 hyphen-range fix — `hyphenReplace` reconstructs from/to from
-  component groups; baseline 1440 -> 45 (2196 passing). Removed temp
-  probe/diag tests. Pushed.
+  component groups; baseline 1440 -> 45. Pushed.
 - 2026-12-04: M2 range machinery ported and wired (Comparator, Range, RangeRe,
   RegexMatch, TrimComparatorWhitespace); 541 range cases pass (baseline
   1981 -> 1440, 801 passing). Added regenerate test. Pushed e2a066a, 7f93f4c.
