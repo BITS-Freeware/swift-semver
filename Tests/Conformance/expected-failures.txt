@@ -5,9 +5,9 @@
 # The harness fails if a listed case starts passing (the list must shrink)
 # or if an unlisted case fails. This list only ever shrinks.
 
-invalid-versions.json:1	unclassified
-invalid-versions.json:2	unclassified
-invalid-versions.json:3	unclassified
+invalid-versions.json:1	roadmap: arbitrary-length numeric parts (node-semver rejects >2^53 / too long)
+invalid-versions.json:2	roadmap: arbitrary-length numeric parts (node-semver rejects >2^53 / too long)
+invalid-versions.json:3	roadmap: arbitrary-length numeric parts (node-semver rejects >2^53 / too long)
 range-parse.json:0	unclassified
 range-parse.json:1	unclassified
 range-parse.json:2	unclassified
