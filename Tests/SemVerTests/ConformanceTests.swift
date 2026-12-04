@@ -53,11 +53,16 @@ enum Conformance {
         return (kind, rows)
     }
 
-    /// Loads the set of expected-failure case ids.
+    /// Loads the set of expected-failure case ids from the bundle resource.
     static func loadExpected() throws -> Set<String> {
         guard let url = expectedFile else {
             throw ConformanceError.missingExpectedFile
         }
+        return try loadExpected(from: url)
+    }
+
+    /// Loads the set of expected-failure case ids from a file on disk.
+    static func loadExpected(from url: URL) throws -> Set<String> {
         let text = try String(contentsOf: url, encoding: .utf8)
         var set = Set<String>()
         for line in text.split(whereSeparator: \.isNewline) {
@@ -69,6 +74,21 @@ enum Conformance {
             set.insert(id)
         }
         return set
+    }
+
+    /// Computes the sorted list of currently-failing case ids across all
+    /// fixtures. Used by the regenerate test to rewrite the baseline.
+    static func computeFailing() throws -> [String] {
+        var failing: [String] = []
+        for file in files {
+            let (kind, rows) = try load(file)
+            for (i, row) in rows.enumerated() {
+                if !evaluate(kind: kind, row: row) {
+                    failing.append("\(file):\(i)")
+                }
+            }
+        }
+        return failing.sorted()
     }
 
     /// Evaluates one case. Returns true if it passes.
@@ -86,8 +106,25 @@ enum Conformance {
             return evalIncrements(row)
         case "truncations":
             return evalTruncations(row)
+        case "range-parse":
+            return evalRangeParse(row)
+        case "range-include":
+            return evalRangeInclude(row)
+        case "range-exclude":
+            return evalRangeExclude(row)
+        case "range-intersection":
+            return evalRangeIntersection(row)
+        case "comparator-intersection":
+            return evalComparatorIntersection(row)
+        case "version-gt-range":
+            return evalVersionGtRange(row)
+        case "version-lt-range":
+            return evalVersionLtRange(row)
+        case "version-not-gt-range":
+            return evalVersionNotGtRange(row)
+        case "version-not-lt-range":
+            return evalVersionNotLtRange(row)
         default:
-            // Range kinds are not implemented until M2/M3.
             return false
         }
     }
@@ -201,6 +238,120 @@ enum Conformance {
         return result.description == expText
     }
 
+    // MARK: - Range kinds
+
+    /// node-semver `parseOptions`: a non-object (e.g. `true`) means loose.
+    private static func parseOptions(_ any: Any) -> ParseOptions {
+        if let dict = any as? [String: Any] {
+            let loose = (dict["loose"] as? Bool) == true
+            let includePrerelease = (dict["includePrerelease"] as? Bool) == true
+            return ParseOptions(loose: loose, includePrerelease: includePrerelease)
+        }
+        if (any as? Bool) == true {
+            return .loose
+        }
+        return .strict
+    }
+
+    private static func evalRangeParse(_ row: [Any]) -> Bool {
+        guard row.count >= 3, let range = row[0] as? String else { return false }
+        let options = parseOptions(row[2])
+        let expect = row[1]
+        if isNil(expect) {
+            // Invalid range: must not parse.
+            return Range(range, options: options) == nil
+        }
+        guard let expText = expect as? String else { return false }
+        guard let r = Range(range, options: options) else { return false }
+        // `parsed.range` is the formatted string; node compares it to expect.
+        guard r.formatted == expText else { return false }
+        // Parsing both must yield the same result.
+        guard let r2 = Range(expText, options: ParseOptions(loose: options.loose,
+                                                            includePrerelease: r.includePrerelease)) else {
+            return false
+        }
+        return r2.formatted == r.formatted
+    }
+
+    private static func evalRangeInclude(_ row: [Any]) -> Bool {
+        guard row.count >= 2, let range = row[0] as? String, let ver = row[1] as? String else {
+            return false
+        }
+        let options = row.count >= 3 ? parseOptions(row[2]) : .strict
+        guard let r = Range(range, options: options),
+              let v = Version.parse(ver, options: options) else { return false }
+        return r.test(v)
+    }
+
+    private static func evalRangeExclude(_ row: [Any]) -> Bool {
+        guard row.count >= 2, let range = row[0] as? String, let ver = row[1] as? String else {
+            return false
+        }
+        let options = row.count >= 3 ? parseOptions(row[2]) : .strict
+        guard let r = Range(range, options: options),
+              let v = Version.parse(ver, options: options) else { return false }
+        return !r.test(v)
+    }
+
+    private static func evalRangeIntersection(_ row: [Any]) -> Bool {
+        guard row.count >= 3, let r0 = row[0] as? String, let r1 = row[1] as? String,
+              let expect = row[2] as? Bool else { return false }
+        guard let range0 = Range(r0), let range1 = Range(r1) else { return false }
+        return range0.intersects(range1) == expect && range1.intersects(range0) == expect
+    }
+
+    private static func evalComparatorIntersection(_ row: [Any]) -> Bool {
+        guard row.count >= 3, let c0 = row[0] as? String, let c1 = row[1] as? String,
+              let expect = row[2] as? Bool else { return false }
+        let includePrerelease = row.count >= 4 && (row[3] as? Bool) == true
+        let options = ParseOptions(includePrerelease: includePrerelease)
+        guard let comp0 = Comparator.parse(c0), let comp1 = Comparator.parse(c1) else {
+            return false
+        }
+        return comp0.intersects(comp1, options: options) == expect
+            && comp1.intersects(comp0, options: options) == expect
+    }
+
+    private static func evalVersionGtRange(_ row: [Any]) -> Bool {
+        guard row.count >= 2, let range = row[0] as? String, let ver = row[1] as? String else {
+            return false
+        }
+        let options = row.count >= 3 ? parseOptions(row[2]) : .strict
+        guard let r = Range(range, options: options),
+              let v = Version.parse(ver, options: options) else { return false }
+        return r.gtr(v)
+    }
+
+    private static func evalVersionLtRange(_ row: [Any]) -> Bool {
+        guard row.count >= 2, let range = row[0] as? String, let ver = row[1] as? String else {
+            return false
+        }
+        let options = row.count >= 3 ? parseOptions(row[2]) : .strict
+        guard let r = Range(range, options: options),
+              let v = Version.parse(ver, options: options) else { return false }
+        return r.ltr(v)
+    }
+
+    private static func evalVersionNotGtRange(_ row: [Any]) -> Bool {
+        guard row.count >= 2, let range = row[0] as? String, let ver = row[1] as? String else {
+            return false
+        }
+        let options = row.count >= 3 ? parseOptions(row[2]) : .strict
+        guard let r = Range(range, options: options),
+              let v = Version.parse(ver, options: options) else { return false }
+        return !r.gtr(v)
+    }
+
+    private static func evalVersionNotLtRange(_ row: [Any]) -> Bool {
+        guard row.count >= 2, let range = row[0] as? String, let ver = row[1] as? String else {
+            return false
+        }
+        let options = row.count >= 3 ? parseOptions(row[2]) : .strict
+        guard let r = Range(range, options: options),
+              let v = Version.parse(ver, options: options) else { return false }
+        return !r.ltr(v)
+    }
+
     // MARK: - Helpers
 
     private static func isNil(_ any: Any) -> Bool {
@@ -266,5 +417,43 @@ final class ConformanceTests: XCTestCase {
                        "expected-failures.txt does not match the actual failing set")
         print("Conformance: \(total) cases, \(failing.count) expected failures, " +
               "\(total - failing.count) passing.")
+    }
+
+    /// Regenerates `expected-failures.txt` from the current failing set.
+    ///
+    /// Gated behind `SEMVER_REGENERATE=1` so it never runs in CI or a normal
+    /// `swift test`. The path to the source baseline is taken from
+    /// `SEMVER_BASELINE_PATH`. The new set must be a subset of the old one:
+    /// the list only ever shrinks, so a growth is a real regression and
+    /// aborts the rewrite.
+    func testRegenerateBaseline() throws {
+        guard ProcessInfo.processInfo.environment["SEMVER_REGENERATE"] == "1" else {
+            throw XCTSkip("set SEMVER_REGENERATE=1 to rewrite the baseline")
+        }
+        let path = ProcessInfo.processInfo.environment["SEMVER_BASELINE_PATH"]
+        guard let path else {
+            XCTFail("SEMVER_BASELINE_PATH must point at expected-failures.txt")
+            return
+        }
+        let url = URL(fileURLWithPath: path)
+        let old = try Conformance.loadExpected(from: url)
+        let failing = try Conformance.computeFailing()
+        let grown = Set(failing).subtracting(old)
+        if !grown.isEmpty {
+            XCTFail("baseline would grow (new failures): \(grown.sorted())")
+            return
+        }
+        let header = """
+        # Expected conformance failures.
+
+        # One case per line: "<file>.json:<index>\t<reason>".
+
+        # The harness fails if a listed case starts passing (the list must shrink)
+        # or if an unlisted case fails. This list only ever shrinks.
+
+        """
+        let body = failing.map { "\($0)\tunclassified" }.joined(separator: "\n") + "\n"
+        try (header + body).write(to: url, atomically: true, encoding: .utf8)
+        print("Regenerated \(path): \(old.count) -> \(failing.count) expected failures.")
     }
 }

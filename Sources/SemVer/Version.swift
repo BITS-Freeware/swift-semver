@@ -8,10 +8,13 @@ public struct ParseOptions: Sendable, Hashable {
     /// The maximum number of characters a version string may have.
     /// `nil` means no limit.
     public var maxLength: Int?
+    /// When `true`, ranges include prerelease versions when testing.
+    public var includePrerelease: Bool
 
-    public init(loose: Bool = false, maxLength: Int? = 256) {
+    public init(loose: Bool = false, maxLength: Int? = 256, includePrerelease: Bool = false) {
         self.loose = loose
         self.maxLength = maxLength
+        self.includePrerelease = includePrerelease
     }
 
     public static let strict = ParseOptions()
@@ -152,6 +155,15 @@ public struct Version: Sendable {
 extension Version: Comparable {
     public static func < (lhs: Version, rhs: Version) -> Bool {
         lhs.comparePrecedence(rhs) < 0
+    }
+    public static func > (lhs: Version, rhs: Version) -> Bool {
+        lhs.comparePrecedence(rhs) > 0
+    }
+    public static func <= (lhs: Version, rhs: Version) -> Bool {
+        lhs.comparePrecedence(rhs) <= 0
+    }
+    public static func >= (lhs: Version, rhs: Version) -> Bool {
+        lhs.comparePrecedence(rhs) >= 0
     }
 }
 
