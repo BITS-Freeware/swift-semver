@@ -1,22 +1,25 @@
 # Status
 
 - **Current milestone:** M1 (versions)
-- **Last done:** M0 complete (2026-12-03): `check.sh` green locally and on CI (ubuntu + macos).
-- **Next step:** M1 — full SemVer parse/serialize/precedence + node-semver valid, invalid,
-  comparison, equality and increment fixtures passing.
+- **Last done:** M1 increment — `Version.increment` now matches node-semver's `inc()`
+  exactly (pre* guard, release/major/minor/patch, pre branch with identifierBase
+  coercion); harness reads `identifierBase` by real type + options->identifier shift.
+  73 increment cases now pass.
+- **Next step:** M1 — keep shrinking `expected-failures.txt`: remaining 1994 failures
+  are range (M2/M3), arbitrary-length numeric parts, and any residual version cases.
 - **Blocked on:** nothing.
 
-## M0 state
+## M1 state
 
-- `Package.swift`: product `SemVer`, no dependencies.
 - `Sources/SemVer/`: `BigInt` (arbitrary-precision), `Version` (parse strict/loose,
   precedence, Comparable/Hashable/Codable), `VersionIncrement` (bump/truncate/increment).
+- `increment` matches node-semver `inc()`: `IdentifierBase` enum (absent/false/number/
+  string), build metadata dropped, `loose` flag for identifier validation.
 - `scripts/check.sh`: `swift build --build-tests` + `swift test`.
 - `.github/workflows/ci.yml`: runs `check.sh` on `ubuntu-latest` and `macos-latest`.
-- `Tests/SemVerTests/ConformanceTests.swift`: harness loads every node-semver case.
-- `Tests/Conformance/expected-failures.txt`: 2067 listed failures (range M2/M3,
-  prerelease inc M1, arbitrary-length numeric parts). List only shrinks.
-- Local: `check.sh` passes; 2241 conformance cases, 2067 expected, 174 passing.
+- `Tests/Conformance/expected-failures.txt`: 1994 listed failures (range M2/M3,
+  arbitrary-length numeric parts, residual version cases). List only shrinks.
+- Local: `check.sh` passes; 2241 conformance cases, 1994 expected, 247 passing.
 
 ## Needs the Maintainer
 
@@ -24,6 +27,8 @@
 
 ## Log
 
+- 2026-12-03: M1 increment — `increment` matches node-semver `inc()`; 73 increment
+  cases now pass (247 passing / 1994 expected). Pushed 3d1e81b; awaiting CI.
 - 2026-12-03: M0 done — CI green on `main` (ubuntu-latest + macos-latest, run 47226418080).
 - 2026-12-03: M0 built locally — library, harness, fixtures, check.sh, CI workflow;
   `check.sh` green. Pushed; awaiting CI on `main`.
