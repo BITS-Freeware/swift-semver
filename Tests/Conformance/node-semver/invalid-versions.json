@@ -31,8 +31,7 @@
       "xyz",
       "even loose as an opt, same",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [

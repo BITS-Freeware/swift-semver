@@ -878,8 +878,7 @@
       "prerelease",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       },
       "invalid/preid"
     ]

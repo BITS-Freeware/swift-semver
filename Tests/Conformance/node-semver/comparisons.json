@@ -21,17 +21,13 @@
     [
       "0.99.0",
       "0.10.0",
-      {
-        "__type": "object",
-        "toString": "[object Object]"
-      }
+      {}
     ],
     [
       "2.0.0",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": false
       }
     ],
     [
@@ -43,8 +39,7 @@
       "v0.0.1",
       "0.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [

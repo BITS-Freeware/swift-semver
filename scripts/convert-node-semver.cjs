@@ -27,7 +27,28 @@ function norm(v) {
   if (v instanceof RegExp) return { __type: 'regexp', source: v.source, flags: v.flags }
   if (Array.isArray(v)) return v.map(norm)
   if (typeof v === 'object') {
-    // e.g. { toString: () => '1.2.3' }
+    // A plain object whose values are all JSON-safe (boolean, number, string,
+    // null) is kept as-is — e.g. { loose: true, includePrerelease: false }.
+    // Anything else (a toString object, a function, etc.) is tagged.
+    const keys = Object.keys(v)
+    const allSimple = keys.every((k) => {
+      const val = v[k]
+      return (
+        val === null ||
+        val === undefined ||
+        typeof val === 'string' ||
+        typeof val === 'boolean' ||
+        typeof val === 'number'
+      )
+    })
+    if (allSimple) {
+      const out = {}
+      for (const k of keys) {
+        if (v[k] === undefined) continue // { loose: undefined } ≡ {}
+        out[k] = v[k]
+      }
+      return out
+    }
     return { __type: 'object', toString: typeof v.toString === 'function' ? v.toString() : String(v) }
   }
   return String(v)

@@ -326,8 +326,7 @@
       "0.7.x",
       "0.7.2-beta",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ]
   ]

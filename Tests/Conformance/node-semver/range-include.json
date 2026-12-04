@@ -60,17 +60,13 @@
     [
       "*",
       "1.2.3",
-      {
-        "__type": "object",
-        "toString": "[object Object]"
-      }
+      {}
     ],
     [
       "*",
       "v1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": 123
       }
     ],
     [
@@ -86,25 +82,20 @@
       ">=1.0.0",
       "1.0.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": null
       }
     ],
     [
       ">=1.0.0",
       "1.1.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": 0
       }
     ],
     [
       ">1.0.0",
       "1.0.1",
-      {
-        "__type": "object",
-        "toString": "[object Object]"
-      }
+      {}
     ],
     [
       ">1.0.0",
@@ -303,8 +294,7 @@
       "~ 1.0.3alpha",
       "1.0.12",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
@@ -459,168 +449,147 @@
       "2.x",
       "2.0.0-pre.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "2.x",
       "2.1.0-pre.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.1.x",
       "1.1.0-a",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.1.x",
       "1.1.1-a",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.1",
       "1.1.0-a",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.1.x",
       "1.1.0-a",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.1",
       "1.1.1-a",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~2",
       "2.0.0-pre.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~2.x",
       "2.0.0-pre.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "*",
       "1.0.0-rc1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.0.0-0",
       "1.0.1-rc1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.0.0-rc2",
       "1.0.1-rc1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.0.0",
       "1.0.1-rc1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.0.0",
       "1.1.0-rc1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1 - 2",
       "2.0.0-pre",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1 - 2",
       "1.0.0-pre",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.0 - 2",
       "1.0.0-pre",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=0.7.x",
       "0.7.0-asdf",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=0.7.x",
       "0.7.0-asdf",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=0.7.x",
       "0.7.0-asdf",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.0.0 <=1.1.0",
       "1.1.0-pre",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ]
   ]

@@ -1746,8352 +1746,7656 @@
       "1.0.0 - 2.0.0",
       ">=1.0.0 <=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1 - 2",
       ">=1.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.0 - 2.0",
       ">=1.0.0 <2.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.0.0",
       "1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.0.0",
       ">1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">= 1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=  1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=   1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "> 1.0.0",
       ">1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">  1.0.0",
       ">1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=   2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<= 2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=  2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<    2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<\t2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev = 1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "< 2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<﻿2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 = 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "== 1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">v= 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "> +foo 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1 +a +b = 2",
       ">=1.0.0 <2.0.0-0 >=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~ +build 1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~> +build 1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^ +build 1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=\t1.2.3 <\n2.0.0",
       ">=1.2.3 <2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "= v1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3\t=\n1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">= 1.2 < 2",
       ">=1.2.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~ 1.2 >= 1.2.3",
       ">=1.2.0 <1.3.0-0 >=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^ 0.2.3 < 0.3.0",
       ">=0.2.3 <0.3.0-0 <0.3.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">= 1.x <= 2.X",
       ">=1.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "> *",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<= 0.x",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3+dev = 1.2.3+build",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">= 1 +build < 2",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 +build = 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "= 01.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 = 1.2.3 || >= 2 < 3",
       "1.2.3||>=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3+build - 2.0.0+build",
       ">=1.2.3 <=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">= 2 < 1",
       ">=2.0.0 <1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">= 1.2.3 > 1.2.3",
       ">=1.2.3 >1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=>1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=<1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "><1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "> = 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "== 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-v = 1.2.3-v",
       "1.2.3-v",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-vv = 1.2.3-vv",
       "1.2.3-vv",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-1.dev = 1.2.3-1.dev",
       "1.2.3-1.dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev.1 = 1.2.3-dev.1",
       "1.2.3-dev.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-beta.1 = 1.2.3-beta.1",
       "1.2.3-beta.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-preview = 1.2.3-preview",
       "1.2.3-preview",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev\t=\n1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev =﻿1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev+build = 1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev +build = 1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2.3-dev = 1.2.3-dev",
       ">=1.2.3-dev 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.2.3-dev = 1.2.3-dev",
       "<=1.2.3-dev 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.2.3-dev = 1.2.3-dev",
       ">=1.2.3-dev <1.3.0-0 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.2.3-dev = 1.2.3-dev",
       ">=1.2.3-dev <2.0.0-0 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev <= 1.2.3",
       "1.2.3-dev <=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev = 1",
       "1.2.3-dev >=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev = x",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev = *",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev || = 2.0.0",
       "1.2.3-dev||2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev - 2.0.0-dev",
       ">=1.2.3-dev <=2.0.0-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev= 1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev== 1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev= 1 || 2.0.0",
       "2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-dev || 1.2.3-dev= x",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 || 1.2.3= x",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=0.1.97",
       ">=0.1.97",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "0.1.20 || 1.2.4",
       "0.1.20||1.2.4",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=0.2.3 || <0.0.1",
       ">=0.2.3||<0.0.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "||",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "2.x.x",
       ">=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.x",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.x || 2.x",
       ">=1.2.0 <1.3.0-0||>=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.5",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.*.5",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.5 || 2.x",
       ">=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "> invalid",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "x.1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "x.1.2",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "x.x.1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "vvv1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">= vvv1",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "vvv1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "===1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "v=1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "2.*.*",
       ">=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.*",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.* || 2.*",
       ">=1.2.0 <1.3.0-0||>=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "2",
       ">=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "2.3",
       ">=2.3.0 <2.4.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~2.4",
       ">=2.4.0 <2.5.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~>3.2.1",
       ">=3.2.1 <3.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~>1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~> 1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.0",
       ">=1.0.0 <1.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~ 1.0",
       ">=1.0.0 <1.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.x",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.2",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.2.x",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.2.3",
       ">=1.2.3 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.2.3-beta.4",
       ">=1.2.3-beta.4 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^ 1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0.1",
       ">=0.1.0 <0.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.0",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.2",
       ">=1.2.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0.0.1",
       ">=0.0.1 <0.0.2-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0.0.1-beta",
       ">=0.0.1-beta <0.0.2-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0.1.2",
       ">=0.1.2 <0.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.2.3",
       ">=1.2.3 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.2.3-beta.4",
       ">=1.2.3-beta.4 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "< 1",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">= 1",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.2",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "< 1.2",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">01.02.03",
       ">1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.2.3beta",
       ">=1.2.3-beta <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^ 1.2 ^ 1",
       ">=1.2.0 <2.0.0-0 >=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2 - 3.4.5",
       ">=1.2.0 <=3.4.5",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 - 3.4",
       ">=1.2.3 <3.5.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2 - 3.4",
       ">=1.2.0 <3.5.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1",
       ">=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.2",
       ">=1.3.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<x <* || >* 2.x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">x 2.x || * || <x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=09090",
       ">=9090.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=09090-0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^9007199254740991.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=9007199254740991.0.0",
       "9007199254740991.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^9007199254740990.0.0",
       ">=9007199254740990.0.0 <9007199254740991.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.x+build >2.x+build",
       ">=1.0.0 <2.0.0-0 >=3.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.x+build <2.x.x+build",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.x+build || 2.x.x+build",
       ">=1.0.0 <2.0.0-0||>=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x+build.123",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.x+meta-data",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.x+build.123 >2.x.x+meta-data",
       ">=1.0.0 <2.0.0-0 >=3.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.x+build <2.x.x+meta",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.x+build <=2.x.x+meta",
       ">=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       " 1.x.x+build   >2.x.x+build  ",
       ">=1.0.0 <2.0.0-0 >=3.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.x+build",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.x.x+build",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.2.x+build",
       ">=1.2.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.x+meta-data",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.x.x+build.123",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.x+build",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.x.x+build",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.2.x+build",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.x+meta-data",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.x.x+build.123",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.x.x+build || ~2.x.x+meta",
       ">=1.0.0 <2.0.0-0||>=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.x.x+build >2.x+meta",
       ">=1.0.0 <2.0.0-0 >=3.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.x+build.123 <2.x.x+meta-data",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.x-alpha+build",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.x.x-alpha+build",
       ">=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.x.x-alpha+build <2.x.x+build",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.x-alpha+build || 2.x.x+build",
       ">=1.0.0 <2.0.0-0||>=2.0.0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "4.17.0+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa3",
       "4.17.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "4.17.0+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       "4.17.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "v1.0+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaax6",
       ">=1.0.0 <1.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa - 2.0.0",
       ">=1.2.3 <=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "> 1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">= 1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">=1.2.3 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">=1.2.3 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3+sha512.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3+sha256.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa || 2.0.0+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
       "1.2.3||2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.X",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.*",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x.x",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.x",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.X",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.*",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1.x",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1.X",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1.*",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1.x.x",
       ">=1.0.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1.2",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1.2.x",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1.2.X",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=1.2.*",
       ">=1.2.0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "=*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.2.3",
       ">1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1",
       ">=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.x",
       ">=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.X",
       ">=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.*",
       ">=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.x.x",
       ">=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.2",
       ">=1.3.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.2.x",
       ">=1.3.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.2.X",
       ">=1.3.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.2.*",
       ">=1.3.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">x.x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">*.*.*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2.3",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.x",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.X",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.*",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.x.x",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2",
       ">=1.2.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2.x",
       ">=1.2.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2.X",
       ">=1.2.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2.*",
       ">=1.2.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.2.3",
       "<1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.x",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.X",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.*",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.x.x",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.2",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.2.x",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.2.X",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<1.2.*",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<x.x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<*.*.*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.2.3",
       "<=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.x",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.X",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.*",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.x.x",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.2",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.2.x",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.2.X",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=1.2.*",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=0.0.0",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=0.0.0-0",
       ">=0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "0",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "0.0.0",
       "0.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<0",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~>x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~0",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~0.0.1",
       ">=0.0.1 <0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~0.2.3-beta.1",
       ">=0.2.3-beta.1 <0.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0.0.x",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0.0.0",
       "<0.0.1-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0.1.2-beta.1",
       ">=0.1.2-beta.1 <0.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "* - *",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "* - 2.3.4",
       "<=2.3.4",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 - *",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.x - 2.3.x",
       ">=1.0.0 <2.4.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2 - 3",
       ">=1.2.0 <4.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-beta.1 - 2.3.4",
       ">=1.2.3-beta.1 <=2.3.4",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 - 2.3.4-beta.1",
       ">=1.2.3 <=2.3.4-beta.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2\t-\n2.3",
       ">=1.2.0 <2.4.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2.3 >=1.2.3 <2.0.0 <2.0.0",
       ">=1.2.3 <2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "* >=1.2.3 *",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2.3 <* <2.0.0",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<* || >=1.2.3",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2.3 || >*",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       " || 1.2.3",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 || ",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "||||",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 || invalid",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "invalid || 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "invalid || invalid",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=1.2.3 invalid <2.0.0",
       ">=1.2.3 <2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-01",
       "1.2.3-1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-01alpha",
       "1.2.3-01alpha",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-0",
       "1.2.3-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3+00",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-",
       "1.2.3--",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-alpha..1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-alpha_1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3+",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3+build..1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3.4",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3, <2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 | 2.0.0",
       "1.2.3 2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 -",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "- 2.0.0",
       "2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3-2.0.0",
       "1.2.3-2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~01.02.03",
       ">=1.2.3 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^01.02.03",
       ">=1.2.3 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">=01.02 <02",
       ">=1.2.0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.9007199254740991.0",
       "1.9007199254740991.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.9007199254740991",
       "1.2.9007199254740991",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "9007199254740992.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.9007199254740992.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.9007199254740992",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "~1.9007199254740991.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "^0.0.9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       ">1.9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "<=9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.2.3 - 1.2.9007199254740991",
       ">=1.2.3 <=1.2.9007199254740991",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ],
     [
       "1.0.0 - 2.0.0",
       ">=1.0.0-0 <2.0.1-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1 - 2",
       ">=1.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.0 - 2.0",
       ">=1.0.0-0 <2.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.0.0",
       "1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.0.0",
       ">1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=  1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=   1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "> 1.0.0",
       ">1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">  1.0.0",
       ">1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=   2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<= 2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=  2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<    2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<\t2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev = 1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "< 2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<﻿2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 = 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "== 1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">v= 1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "> +foo 1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1 +a +b = 2",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~ +build 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~> +build 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^ +build 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=\t1.2.3 <\n2.0.0",
       ">=1.2.3 <2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "= v1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3\t=\n1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.2 < 2",
       ">=1.2.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~ 1.2 >= 1.2.3",
       ">=1.2.0-0 <1.3.0-0 >=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^ 0.2.3 < 0.3.0",
       ">=0.2.3 <0.3.0-0 <0.3.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.x <= 2.X",
       ">=1.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "> *",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<= 0.x",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+dev = 1.2.3+build",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">= 1 +build < 2",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 +build = 1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "= 01.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 = 1.2.3 || >= 2 < 3",
       "1.2.3||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+build - 2.0.0+build",
       ">=1.2.3-0 <2.0.1-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">= 2 < 1",
       ">=2.0.0-0 <1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.2.3 > 1.2.3",
       ">=1.2.3 >1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=>1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=<1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "><1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "> = 1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "== 1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-v = 1.2.3-v",
       "1.2.3-v",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-vv = 1.2.3-vv",
       "1.2.3-vv",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-1.dev = 1.2.3-1.dev",
       "1.2.3-1.dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev.1 = 1.2.3-dev.1",
       "1.2.3-dev.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-beta.1 = 1.2.3-beta.1",
       "1.2.3-beta.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-preview = 1.2.3-preview",
       "1.2.3-preview",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev\t=\n1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev =﻿1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev+build = 1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev +build = 1.2.3-dev",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3-dev = 1.2.3-dev",
       ">=1.2.3-dev 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.3-dev = 1.2.3-dev",
       "<=1.2.3-dev 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3-dev = 1.2.3-dev",
       ">=1.2.3-dev <1.3.0-0 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.3-dev = 1.2.3-dev",
       ">=1.2.3-dev <2.0.0-0 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev <= 1.2.3",
       "1.2.3-dev <=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev = 1",
       "1.2.3-dev >=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev = x",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev = *",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev || = 2.0.0",
       "1.2.3-dev||2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev - 2.0.0-dev",
       ">=1.2.3-dev <=2.0.0-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev= 1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev== 1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev= 1 || 2.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev || 1.2.3-dev= x",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 || 1.2.3= x",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=0.1.97",
       ">=0.1.97",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "0.1.20 || 1.2.4",
       "0.1.20||1.2.4",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=0.2.3 || <0.0.1",
       ">=0.2.3||<0.0.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "||",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "2.x.x",
       ">=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.x",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.x || 2.x",
       ">=1.2.0-0 <1.3.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.5",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.*.5",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.5 || 2.x",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "> invalid",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "x.1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "x.1.2",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "x.x.1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "vvv1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">= vvv1",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "vvv1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "===1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "v=1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "2.*.*",
       ">=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.*",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.* || 2.*",
       ">=1.2.0-0 <1.3.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "2",
       ">=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "2.3",
       ">=2.3.0-0 <2.4.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~2.4",
       ">=2.4.0-0 <2.5.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~>3.2.1",
       ">=3.2.1 <3.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~>1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~> 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.0",
       ">=1.0.0-0 <1.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~ 1.0",
       ">=1.0.0-0 <1.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.2",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.x",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3",
       ">=1.2.3 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3-beta.4",
       ">=1.2.3-beta.4 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^ 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.1",
       ">=0.1.0-0 <0.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.0",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.2",
       ">=1.2.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.1",
       ">=0.0.1 <0.0.2-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.1-beta",
       ">=0.0.1-beta <0.0.2-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.1.2",
       ">=0.1.2 <0.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.3",
       ">=1.2.3 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.3-beta.4",
       ">=1.2.3-beta.4 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "< 1",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">= 1",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.2",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "< 1.2",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">01.02.03",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3beta",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^ 1.2 ^ 1",
       ">=1.2.0-0 <2.0.0-0 >=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2 - 3.4.5",
       ">=1.2.0-0 <3.4.6-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 - 3.4",
       ">=1.2.3-0 <3.5.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2 - 3.4",
       ">=1.2.0-0 <3.5.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.2",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<x <* || >* 2.x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">x 2.x || * || <x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=09090",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=09090-0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^9007199254740991.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=9007199254740991.0.0",
       "9007199254740991.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^9007199254740990.0.0",
       ">=9007199254740990.0.0 <9007199254740991.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+build >2.x+build",
       ">=1.0.0-0 <2.0.0-0 >=3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.x+build <2.x.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+build || 2.x.x+build",
       ">=1.0.0-0 <2.0.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x+build.123",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+meta-data",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+build.123 >2.x.x+meta-data",
       ">=1.0.0-0 <2.0.0-0 >=3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+build <2.x.x+meta",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.x+build <=2.x.x+meta",
       ">=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       " 1.x.x+build   >2.x.x+build  ",
       ">=1.0.0-0 <2.0.0-0 >=3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.x.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.x+build",
       ">=1.2.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.x+meta-data",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.x.x+build.123",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.x.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.x+build",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.x+meta-data",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.x.x+build.123",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.x.x+build || ~2.x.x+meta",
       ">=1.0.0-0 <2.0.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.x.x+build >2.x+meta",
       ">=1.0.0-0 <2.0.0-0 >=3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.x+build.123 <2.x.x+meta-data",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x-alpha+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.x.x-alpha+build",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.x.x-alpha+build <2.x.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x-alpha+build || 2.x.x+build",
       ">=1.0.0-0 <2.0.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "4.17.0+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa3",
       "4.17.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "4.17.0+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       "4.17.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "v1.0+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaax6",
       ">=1.0.0-0 <1.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa - 2.0.0",
       ">=1.2.3-0 <2.0.1-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "> 1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">=1.2.3 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">=1.2.3 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+sha512.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+sha256.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa || 2.0.0+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
       "1.2.3||2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.X",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.*",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.x",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.X",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.*",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1.X",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1.*",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1.x.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1.2",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1.2.x",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1.2.X",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=1.2.*",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "=*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.2.3",
       ">1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.x",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.X",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.*",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.x.x",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.2",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.2.x",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.2.X",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.2.*",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">x.x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">*.*.*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.x",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.X",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.*",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.x.x",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2",
       ">=1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.x",
       ">=1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.X",
       ">=1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.*",
       ">=1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.2.3",
       "<1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.x",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.X",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.*",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.x.x",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.2",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.2.x",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.2.X",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<1.2.*",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<x.x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<*.*.*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.3",
       "<=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.x",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.X",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.*",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.x.x",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.x",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.X",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.*",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=0.0.0",
       ">=0.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=0.0.0-0",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "0",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "0.0.0",
       "0.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<0",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~>x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~0",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~0.0.1",
       ">=0.0.1 <0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~0.2.3-beta.1",
       ">=0.2.3-beta.1 <0.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.x",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.0",
       ">=0.0.0 <0.0.1-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.1.2-beta.1",
       ">=0.1.2-beta.1 <0.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "* - *",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "* - 2.3.4",
       "<2.3.5-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 - *",
       ">=1.2.3-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x - 2.3.x",
       ">=1.0.0-0 <2.4.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2 - 3",
       ">=1.2.0-0 <4.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-beta.1 - 2.3.4",
       ">=1.2.3-beta.1 <2.3.5-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 - 2.3.4-beta.1",
       ">=1.2.3-0 <=2.3.4-beta.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2\t-\n2.3",
       ">=1.2.0-0 <2.4.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3 >=1.2.3 <2.0.0 <2.0.0",
       ">=1.2.3 <2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "* >=1.2.3 *",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3 <* <2.0.0",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<* || >=1.2.3",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3 || >*",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       " || 1.2.3",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 || ",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "||||",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 || invalid",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "invalid || 1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "invalid || invalid",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3 invalid <2.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-01",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-01alpha",
       "1.2.3-01alpha",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-0",
       "1.2.3-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+00",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-alpha..1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-alpha_1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+build..1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3.4",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3, <2.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 | 2.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 -",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "- 2.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-2.0.0",
       "1.2.3-2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~01.02.03",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^01.02.03",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">=01.02 <02",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.9007199254740991.0",
       "1.9007199254740991.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.9007199254740991",
       "1.2.9007199254740991",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "9007199254740992.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.9007199254740992.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.9007199254740992",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "~1.9007199254740991.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       ">1.9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "<=9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 - 1.2.9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.0.0 - 2.0.0",
       ">=1.0.0-0 <2.0.1-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1 - 2",
       ">=1.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.0 - 2.0",
       ">=1.0.0-0 <2.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.0.0",
       "1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.0.0",
       ">1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=  1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=   1.0.0",
       ">=1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "> 1.0.0",
       ">1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">  1.0.0",
       ">1.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=   2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<= 2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=  2.0.0",
       "<=2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<    2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<\t2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev = 1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "< 2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<﻿2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 = 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "== 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">v= 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "> +foo 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1 +a +b = 2",
       ">=1.0.0-0 <2.0.0-0 >=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~ +build 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~> +build 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^ +build 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=\t1.2.3 <\n2.0.0",
       ">=1.2.3 <2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "= v1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3\t=\n1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.2 < 2",
       ">=1.2.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~ 1.2 >= 1.2.3",
       ">=1.2.0-0 <1.3.0-0 >=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^ 0.2.3 < 0.3.0",
       ">=0.2.3 <0.3.0-0 <0.3.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.x <= 2.X",
       ">=1.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "> *",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<= 0.x",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+dev = 1.2.3+build",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">= 1 +build < 2",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 +build = 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "= 01.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 = 1.2.3 || >= 2 < 3",
       "1.2.3||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+build - 2.0.0+build",
       ">=1.2.3-0 <2.0.1-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">= 2 < 1",
       ">=2.0.0-0 <1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.2.3 > 1.2.3",
       ">=1.2.3 >1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=>1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=<1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "><1.2.3",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "> = 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "== 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-v = 1.2.3-v",
       "1.2.3-v",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-vv = 1.2.3-vv",
       "1.2.3-vv",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-1.dev = 1.2.3-1.dev",
       "1.2.3-1.dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev.1 = 1.2.3-dev.1",
       "1.2.3-dev.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-beta.1 = 1.2.3-beta.1",
       "1.2.3-beta.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-preview = 1.2.3-preview",
       "1.2.3-preview",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev\t=\n1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev =﻿1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev+build = 1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev +build = 1.2.3-dev",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3-dev = 1.2.3-dev",
       ">=1.2.3-dev 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.3-dev = 1.2.3-dev",
       "<=1.2.3-dev 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3-dev = 1.2.3-dev",
       ">=1.2.3-dev <1.3.0-0 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.3-dev = 1.2.3-dev",
       ">=1.2.3-dev <2.0.0-0 1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev <= 1.2.3",
       "1.2.3-dev <=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev = 1",
       "1.2.3-dev >=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev = x",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev = *",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev || = 2.0.0",
       "1.2.3-dev||2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev - 2.0.0-dev",
       ">=1.2.3-dev <=2.0.0-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev= 1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev== 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev= 1 || 2.0.0",
       "2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-dev || 1.2.3-dev= x",
       "1.2.3-dev",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 || 1.2.3= x",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=0.1.97",
       ">=0.1.97",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "0.1.20 || 1.2.4",
       "0.1.20||1.2.4",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=0.2.3 || <0.0.1",
       ">=0.2.3||<0.0.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "||",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "2.x.x",
       ">=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.x",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.x || 2.x",
       ">=1.2.0-0 <1.3.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.5",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.*.5",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.5 || 2.x",
       ">=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "> invalid",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "x.1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "x.1.2",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "x.x.1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "vvv1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">= vvv1",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "vvv1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "===1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "v=1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "2.*.*",
       ">=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.*",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.* || 2.*",
       ">=1.2.0-0 <1.3.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "2",
       ">=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "2.3",
       ">=2.3.0-0 <2.4.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~2.4",
       ">=2.4.0-0 <2.5.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~>3.2.1",
       ">=3.2.1 <3.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~>1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~> 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.0",
       ">=1.0.0-0 <1.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~ 1.0",
       ">=1.0.0-0 <1.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.2",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.x",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3",
       ">=1.2.3 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3-beta.4",
       ">=1.2.3-beta.4 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^ 1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0.1",
       ">=0.1.0-0 <0.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.0",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.2",
       ">=1.2.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.1",
       ">=0.0.1 <0.0.2-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.1-beta",
       ">=0.0.1-beta <0.0.2-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0.1.2",
       ">=0.1.2 <0.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.3",
       ">=1.2.3 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.3-beta.4",
       ">=1.2.3-beta.4 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "< 1",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">= 1",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.2",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "< 1.2",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">01.02.03",
       ">1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3beta",
       ">=1.2.3-beta <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^ 1.2 ^ 1",
       ">=1.2.0-0 <2.0.0-0 >=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2 - 3.4.5",
       ">=1.2.0-0 <3.4.6-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 - 3.4",
       ">=1.2.3-0 <3.5.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2 - 3.4",
       ">=1.2.0-0 <3.5.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.2",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<x <* || >* 2.x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">x 2.x || * || <x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=09090",
       ">=9090.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=09090-0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^9007199254740991.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=9007199254740991.0.0",
       "9007199254740991.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^9007199254740990.0.0",
       ">=9007199254740990.0.0 <9007199254740991.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+build >2.x+build",
       ">=1.0.0-0 <2.0.0-0 >=3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.x+build <2.x.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+build || 2.x.x+build",
       ">=1.0.0-0 <2.0.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x+build.123",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+meta-data",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+build.123 >2.x.x+meta-data",
       ">=1.0.0-0 <2.0.0-0 >=3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x+build <2.x.x+meta",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.x+build <=2.x.x+meta",
       ">=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       " 1.x.x+build   >2.x.x+build  ",
       ">=1.0.0-0 <2.0.0-0 >=3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.x.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.x+build",
       ">=1.2.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.x+meta-data",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.x.x+build.123",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.x.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.x+build",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.x+meta-data",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.x.x+build.123",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.x.x+build || ~2.x.x+meta",
       ">=1.0.0-0 <2.0.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.x.x+build >2.x+meta",
       ">=1.0.0-0 <2.0.0-0 >=3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.x+build.123 <2.x.x+meta-data",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x-alpha+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.x.x-alpha+build",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.x.x-alpha+build <2.x.x+build",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x-alpha+build || 2.x.x+build",
       ">=1.0.0-0 <2.0.0-0||>=2.0.0-0 <3.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "4.17.0+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa3",
       "4.17.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "4.17.0+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       "4.17.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "v1.0+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaax6",
       ">=1.0.0-0 <1.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa - 2.0.0",
       ">=1.2.3-0 <2.0.1-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "> 1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">= 1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">=1.2.3 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       ">=1.2.3 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+sha512.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+sha256.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa || 2.0.0+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
       "1.2.3||2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.X",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.*",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.x",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.X",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.*",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1.X",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1.*",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1.x.x",
       ">=1.0.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1.2",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1.2.x",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1.2.X",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=1.2.*",
       ">=1.2.0-0 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "=*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.2.3",
       ">1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.x",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.X",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.*",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.x.x",
       ">=2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.2",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.2.x",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.2.X",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.2.*",
       ">=1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">x.x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">*.*.*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.x",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.X",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.*",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.x.x",
       ">=1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2",
       ">=1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.x",
       ">=1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.X",
       ">=1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.*",
       ">=1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.2.3",
       "<1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.x",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.X",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.*",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.x.x",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.2",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.2.x",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.2.X",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<1.2.*",
       "<1.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<X",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<x.x",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<*.*.*",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.3",
       "<=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.x",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.X",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.*",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.x.x",
       "<2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.x",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.X",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=1.2.*",
       "<1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=x.x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=*.*.*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=0.0.0",
       ">=0.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=0.0.0-0",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "0",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "0.0.0",
       "0.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<0",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~*",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~>x",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^X",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~0",
       "<1.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~0.0.1",
       ">=0.0.1 <0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~0.2.3-beta.1",
       ">=0.2.3-beta.1 <0.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0.0",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.x",
       "<0.1.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.0",
       ">=0.0.0 <0.0.1-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0.1.2-beta.1",
       ">=0.1.2-beta.1 <0.2.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "* - *",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "* - 2.3.4",
       "<2.3.5-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 - *",
       ">=1.2.3-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.x - 2.3.x",
       ">=1.0.0-0 <2.4.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2 - 3",
       ">=1.2.0-0 <4.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-beta.1 - 2.3.4",
       ">=1.2.3-beta.1 <2.3.5-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 - 2.3.4-beta.1",
       ">=1.2.3-0 <=2.3.4-beta.1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2\t-\n2.3",
       ">=1.2.0-0 <2.4.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3 >=1.2.3 <2.0.0 <2.0.0",
       ">=1.2.3 <2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "* >=1.2.3 *",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3 <* <2.0.0",
       "<0.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<* || >=1.2.3",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3 || >*",
       ">=1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       " || 1.2.3",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 || ",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "||||",
       "*",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 || invalid",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "invalid || 1.2.3",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "invalid || invalid",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=1.2.3 invalid <2.0.0",
       ">=1.2.3 <2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-01",
       "1.2.3-1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-01alpha",
       "1.2.3-01alpha",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-0",
       "1.2.3-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+00",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-",
       "1.2.3--",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-alpha..1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-alpha_1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3+build..1",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3.4",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3, <2.0.0",
       "<2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 | 2.0.0",
       "1.2.3 2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 -",
       "1.2.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "- 2.0.0",
       "2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3-2.0.0",
       "1.2.3-2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~01.02.03",
       ">=1.2.3 <1.3.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^01.02.03",
       ">=1.2.3 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">=01.02 <02",
       ">=1.2.0-0 <2.0.0-0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.9007199254740991.0",
       "1.9007199254740991.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.9007199254740991",
       "1.2.9007199254740991",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "9007199254740992.0.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.9007199254740992.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.9007199254740992",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "~1.9007199254740991.0",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       ">1.9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "<=9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ],
     [
       "1.2.3 - 1.2.9007199254740991",
       null,
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true,
+        "includePrerelease": true
       }
     ]
   ]

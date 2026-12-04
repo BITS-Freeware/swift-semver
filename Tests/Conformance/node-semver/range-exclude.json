@@ -58,8 +58,7 @@
       "1",
       "1.0.0beta",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": 420
       }
     ],
     [
@@ -141,8 +140,7 @@
       "2.x.x",
       "1.1.3",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": null
       }
     ],
     [
@@ -307,48 +305,42 @@
       "2.x",
       "3.0.0-pre.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.0.3",
       "0.0.3-alpha",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^0.2.3",
       "0.2.3-alpha",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.0.0",
       "1.0.0-rc1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.0.0",
       "2.0.0-rc1",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "^1.2.3-rc2",
       "2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
@@ -359,8 +351,7 @@
       "1 - 2",
       "3.0.0-pre",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
@@ -391,16 +382,14 @@
       "1.1.x",
       "1.2.0-a",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.1.x",
       "1.0.0-a",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
@@ -419,16 +408,14 @@
       "1.x",
       "0.0.0-a",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
       "1.x",
       "2.0.0-a",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
@@ -439,8 +426,7 @@
       ">=1.0.0 <1.1.0",
       "1.1.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "includePrerelease": true
       }
     ],
     [
@@ -455,8 +441,7 @@
       "== 1.0.0 || foo",
       "2.0.0",
       {
-        "__type": "object",
-        "toString": "[object Object]"
+        "loose": true
       }
     ]
   ]
