@@ -44,6 +44,8 @@ public struct Comparator: Sendable {
 
     /// True if `version` satisfies this comparator.
     public func test(_ version: Version) -> Bool {
+        // The any comparator (empty value) matches every version.
+        if value.isEmpty { return true }
         switch op {
         case "":
             return version == semver
