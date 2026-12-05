@@ -86,9 +86,25 @@ public struct Version: Sendable {
         // be omitted (node-semver's PRERELEASELOOSE uses `-?`), so `1.2.3tag`
         // parses as `1.2.3-tag` in loose mode.
         if s.hasPrefix("-") {
+            let saved = s
             s = s.dropFirst()
-            guard let pre = parseDotIdentifiers(&s, stopAt: "+", loose: options.loose) else { return nil }
-            prerelease = pre
+            if let pre = parseDotIdentifiers(&s, stopAt: "+", loose: options.loose) {
+                prerelease = pre
+            } else if options.loose {
+                // node-semver's PRERELEASELOOSE is `-?(...)`: the hyphen is
+                // optional, so a bare `-` falls back to a single `-`
+                // identifier (e.g. "1.2.3-" → ["-"]).
+                s = saved
+                s = s.dropFirst()
+                if s.isEmpty {
+                    prerelease = ["-"]
+                    s = Substring()
+                } else {
+                    return nil
+                }
+            } else {
+                return nil
+            }
         } else if options.loose,
                   let ch = s.first,
                   ch.isLetter || ch.isNumber,
@@ -110,8 +126,9 @@ public struct Version: Sendable {
             return nil
         }
 
+        let pre = numberifyPrerelease(prerelease)
         return Version(major: major, minor: minor, patch: patch,
-                       prerelease: prerelease, build: build)
+                       prerelease: pre, build: build)
     }
 
     /// `Number.MAX_SAFE_INTEGER` (2^53 - 1): the largest numeric part node-semver
@@ -250,6 +267,17 @@ public enum SemVerError: Error, Sendable, CustomStringConvertible {
 }
 
 // MARK: - Parsing helpers
+
+private func numberifyPrerelease(_ ids: [String]) -> [String] {
+    ids.map { id in
+        guard !id.isEmpty, id.allSatisfy({ $0 >= "0" && $0 <= "9" }) else { return id }
+        guard let n = BigInt(decimalString: id) else { return id }
+        if n < Version.maxSafeInteger {
+            return n.description
+        }
+        return id
+    }
+}
 
 private func parseNumeric(_ s: inout Substring, loose: Bool) -> BigInt? {
     var digits = Substring()

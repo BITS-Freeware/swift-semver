@@ -298,12 +298,13 @@ enum Conformance {
     }
 
     private static func evalRangeExclude(_ row: [Any]) -> Bool {
-        guard row.count >= 2, let range = row[0] as? String, let ver = row[1] as? String else {
-            return false
-        }
+        guard row.count >= 2, let range = row[0] as? String else { return false }
         let options = row.count >= 3 ? parseOptions(row[2]) : .strict
-        guard let r = Range(range, options: options),
-              let v = Version.parse(ver, options: options) else { return false }
+        guard let r = Range(range, options: options) else { return false }
+        // node-semver returns false (excluded) for unparsable versions.
+        guard let ver = row[1] as? String, let v = Version.parse(ver, options: options) else {
+            return true
+        }
         return !r.test(v)
     }
 
