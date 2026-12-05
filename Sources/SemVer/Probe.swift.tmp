@@ -1,0 +1,4 @@
+import SemVer
+print(Version.parse("0.1.0+meta") as Any)
+print(Version.parse("0.1.0-beta2.a") as Any)
+print(CargoRequirement.parse("=0.1.0+meta") as Any)

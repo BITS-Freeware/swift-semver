@@ -87,17 +87,13 @@ public struct CargoRequirement: Sendable, Hashable {
 
     public func matches(_ version: Version) -> Bool {
         for comparator in comparators {
-            if !matchesComparator(comparator, version: version) { return false }
+            if !matchesImpl(comparator, version: version) { return false }
         }
-        return true
-    }
-
-    private func matchesComparator(_ cmp: CargoComparator, version: Version) -> Bool {
-        guard matchesImpl(cmp, version: version) else { return false }
-        // Prereleases are only considered if the comparator explicitly carries one
-        // and the version's prerelease matches the comparator's release exactly.
         if version.prerelease.isEmpty { return true }
-        return preIsCompatible(cmp, version: version)
+        for comparator in comparators {
+            if preIsCompatible(comparator, version: version) { return true }
+        }
+        return false
     }
 
     private func matchesImpl(_ cmp: CargoComparator, version: Version) -> Bool {
@@ -237,6 +233,9 @@ enum ComparePrerelease {
     }
 
     static func compareIds(_ a: [String], _ b: [String]) -> Int {
+        if a.isEmpty && b.isEmpty { return 0 }
+        if a.isEmpty { return 1 }
+        if b.isEmpty { return -1 }
         let n = min(a.count, b.count)
         for i in 0..<n {
             let x = a[i], y = b[i]
@@ -371,6 +370,13 @@ enum CargoRequirementParser {
                     guard let (pre, afterPre) = parsePrerelease(&s) else { return nil }
                     prerelease = pre
                     s = afterPre
+                }
+                // Build metadata is accepted but ignored (Cargo semantics).
+                if s.hasPrefix("+") {
+                    s = s.dropFirst()
+                    while let ch = s.first, ch != "," && ch != " " && ch != "\t" && ch != "\n" && ch != "\r" {
+                        s = s.dropFirst()
+                    }
                 }
                 if !s.isEmpty && s.first != "," { return nil }
                 scanner = s
