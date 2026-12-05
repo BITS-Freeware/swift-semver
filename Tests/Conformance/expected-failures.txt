@@ -4,7 +4,6 @@
 
 # The harness fails if a listed case starts passing (the list must shrink)
 # or if an unlisted case fails. This list only ever shrinks.
-range-exclude.json:13	unclassified
 range-exclude.json:69	unclassified
 range-exclude.json:70	unclassified
 range-exclude.json:71	unclassified

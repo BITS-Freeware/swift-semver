@@ -240,11 +240,21 @@ enum Conformance {
 
     // MARK: - Range kinds
 
+    /// node-semver treats any truthy value (number, non-empty string) as true.
+    static func isTruthy(_ any: Any?) -> Bool {
+        guard let a = any, !(a is NSNull) else { return false }
+        if let b = a as? Bool { return b }
+        if let n = a as? NSNumber { return n.boolValue }
+        if let s = a as? String { return !s.isEmpty }
+        return true
+    }
+
+
     /// node-semver `parseOptions`: a non-object (e.g. `true`) means loose.
     static func parseOptions(_ any: Any) -> ParseOptions {
         if let dict = any as? [String: Any] {
-            let loose = (dict["loose"] as? Bool) == true
-            let includePrerelease = (dict["includePrerelease"] as? Bool) == true
+            let loose = isTruthy(dict["loose"])
+            let includePrerelease = isTruthy(dict["includePrerelease"])
             return ParseOptions(loose: loose, includePrerelease: includePrerelease)
         }
         if (any as? Bool) == true {
@@ -254,8 +264,8 @@ enum Conformance {
     }
 
     private static func evalRangeParse(_ row: [Any]) -> Bool {
-        guard row.count >= 3, let range = row[0] as? String else { return false }
-        let options = parseOptions(row[2])
+        guard row.count >= 2, let range = row[0] as? String else { return false }
+        let options = row.count >= 3 ? parseOptions(row[2]) : .strict
         let expect = row[1]
         if isNil(expect) {
             // Invalid range: must not parse.
