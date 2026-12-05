@@ -1,9 +1,9 @@
 # Status
 
-- **Current milestone:** M2 (npm ranges) — DONE
+- **Current milestone:** M3 (Cargo requirements) — in progress
 - **Last done:** M2 done — all 2241 node-semver range fixtures pass (expected-failures.txt shrunk to empty). Bare operators rejected (COMPARATOR regex fix); loose prerelease-only ranges parse (bare `-` → `["-"]`); loose prerelease numeric ids numberified. (Comparator.test true for empty value);
   baseline 45 -> 24 (2217 passing). Range-exclude option parsing fix (baseline 24 -> 23, 2218 passing). Hyphen-range fix (1440 -> 45) before that.
-- **Next step:** M3 (Cargo ranges) — see ROADMAP.md.
+- **Next step:** Convert dtolnay/semver crate requirement tests into fixtures under Tests/Conformance/cargo-semver/ (same pattern as node-semver); extend harness to load them; then mark M3 done.
 - **Blocked on:** nothing.
 
 ## M1 state (done)
@@ -35,6 +35,15 @@
 ## Needs the Maintainer
 
 - Nothing yet.
+
+## Log
+
+- 2026-12-05 M3: CargoRequirement matches() prerelease semantics fix + CargoMatchTests (26 checks, all passing).
+
+## M3 state (in progress)
+- `CargoRequirement type: exact/greater/greaterEq/less/lessEq/tilde/caret/wildcard; comma-separated AND; build metadata ignored. Prerelease semantics match the crate (op precedence + per-comparator prerelease compatibility).
+- `CargoMatchTests` (9 tests, 26 checks) covers every row of cargo's requirement tables: >, >=, <, <=, multiple, tilde, caret (incl. prerelease cases), wildcard.
+- Fixed two bugs vs the crate: matches() used comparator-wise prerelease gate (should be ANY comparator); preIsCompatible ordering didn't handle empty-prerelease vertex semantics — caret semantics now implemented as crate (major>0 → major equal && version >= comparator-with-op-adjusted prerelease; zero-major special cases).
 
 ## Log
 
