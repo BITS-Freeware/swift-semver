@@ -2,8 +2,8 @@
 
 - **Current milestone:** M2 (npm ranges)
 - **Last done:** M2 — any-comparator fix (Comparator.test true for empty value);
-  baseline 45 -> 24 (2217 passing). Hyphen-range fix (1440 -> 45) before that.
-- **Next step:** M2 — keep shrinking the 24 remaining range failures
+  baseline 45 -> 24 (2217 passing). Range-exclude option parsing fix (baseline 24 -> 23, 2218 passing). Hyphen-range fix (1440 -> 45) before that.
+- **Next step:** M2 — keep shrinking the 23 remaining range failures
   (range-parse 20, range-exclude 4; range-include/intersection/version-not-lt
   all clear).
 - **Blocked on:** nothing.
@@ -32,7 +32,7 @@
 - Hyphen ranges: `hyphenReplace` reconstructs from/to from component groups
   (fM=0 fm=1 fp=2 fpr=3 | tM=10 tm=11 tp=12 tpr=13) because the Swift
   HYPHENRANGE inlines XRANGEPLAIN without node-semver's outer capture groups.
-- Local: `check.sh` passes; 2241 conformance cases, 24 expected, 2217 passing.
+- Local: `check.sh` passes; 2241 conformance cases, 23 expected, 2218 passing.
 
 ## Needs the Maintainer
 
@@ -40,6 +40,7 @@
 
 ## Log
 
+- 2026-12-04: M2 range-exclude option parsing fix — isTruthy mirrors JS truthiness; baseline 24 -> 23 (2218 passing). Pushed 9aa46af.
 - 2026-12-04: M2 any-comparator fix — Comparator.test returns true for empty value; baseline 45 -> 24. Pushed.
 - 2026-12-04: M2 hyphen-range fix — `hyphenReplace` reconstructs from/to from
   component groups; baseline 1440 -> 45. Pushed.
