@@ -1,9 +1,9 @@
 # Status
 
-- **Current milestone:** M3 (Cargo requirements) — in progress
+- **Current milestone:** M3 (Cargo requirements) — done
 - **Last done:** M2 done — all 2241 node-semver range fixtures pass (expected-failures.txt shrunk to empty). Bare operators rejected (COMPARATOR regex fix); loose prerelease-only ranges parse (bare `-` → `["-"]`); loose prerelease numeric ids numberified. (Comparator.test true for empty value);
   baseline 45 -> 24 (2217 passing). Range-exclude option parsing fix (baseline 24 -> 23, 2218 passing). Hyphen-range fix (1440 -> 45) before that.
-- **Next step:** Convert dtolnay/semver crate requirement tests into fixtures under Tests/Conformance/cargo-semver/ (same pattern as node-semver); extend harness to load them; then mark M3 done.
+- **Next step:** M3 is done pending CI check — see Log.
 - **Blocked on:** nothing.
 
 ## M1 state (done)
@@ -37,6 +37,7 @@
 - Nothing yet.
 
 ## Log
+- 2026-12-05 M3: cargo-semver fixtures (36 reqs / 86 match / 113 no-match, all passing); wildcard 'X.*.*' tolerated.
 
 - 2026-12-05 M3: CargoRequirement matches() prerelease semantics fix + CargoMatchTests (26 checks, all passing).
 
