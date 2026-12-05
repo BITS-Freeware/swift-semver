@@ -1,11 +1,9 @@
 # Status
 
-- **Current milestone:** M2 (npm ranges)
-- **Last done:** M2 — any-comparator fix (Comparator.test true for empty value);
+- **Current milestone:** M2 (npm ranges) — DONE
+- **Last done:** M2 done — all 2241 node-semver range fixtures pass (expected-failures.txt shrunk to empty). Bare operators rejected (COMPARATOR regex fix); loose prerelease-only ranges parse (bare `-` → `["-"]`); loose prerelease numeric ids numberified. (Comparator.test true for empty value);
   baseline 45 -> 24 (2217 passing). Range-exclude option parsing fix (baseline 24 -> 23, 2218 passing). Hyphen-range fix (1440 -> 45) before that.
-- **Next step:** M2 — keep shrinking the 23 remaining range failures
-  (range-parse 20, range-exclude 4; range-include/intersection/version-not-lt
-  all clear).
+- **Next step:** M3 (Cargo ranges) — see ROADMAP.md.
 - **Blocked on:** nothing.
 
 ## M1 state (done)
