@@ -16,6 +16,7 @@ let package = Package(
             resources: [
                 .copy("Conformance/node-semver"),
                 .copy("Conformance/expected-failures.txt"),
+                .copy("Conformance/cargo-semver"),
             ]
         ),
     ]

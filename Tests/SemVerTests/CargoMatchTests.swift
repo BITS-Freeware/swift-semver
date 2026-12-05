@@ -2,6 +2,35 @@ import XCTest
 @testable import SemVer
 
 final class CargoMatchTests: XCTestCase {
+    // MARK: - Crate-derived conformance
+    // Loads Tests/Conformance/cargo-semver/requirements.json and asserts each row.
+    func testCrateRequirements() throws {
+        guard let dir = Bundle.module.url(forResource: "cargo-semver", withExtension: nil) else {
+            XCTFail("cargo-semver fixtures missing")
+            return
+        }
+        let url = dir.appendingPathComponent("requirements.json")
+        let data = try Data(contentsOf: url)
+        let rows = try JSONSerialization.jsonObject(with: data) as! [[String: Any]]
+        var matchCount = 0
+        var noMatchCount = 0
+        for row in rows {
+            let req = row["req"] as! String
+            let parsed = CargoRequirement.parse(req)
+            XCTAssertNotNil(parsed, "requirement failed to parse: \(req)")
+            guard let parsed else { continue }
+            for s in row["matches"] as! [String] {
+                matchCount += 1
+                XCTAssertTrue(parsed.matches(Version.parse(s)!), "\(req) should match \(s)")
+            }
+            for s in row["doesNotMatch"] as! [String] {
+                noMatchCount += 1
+                XCTAssertFalse(parsed.matches(Version.parse(s)!), "\(req) should not match \(s)")
+            }
+        }
+        print("Conformance (cargo-semver): \(rows.count) requirements, \(matchCount) match cases, \(noMatchCount) no-match cases")
+    }
+
     func v(_ s: String) -> Version {
         Version.parse(s)!
     }

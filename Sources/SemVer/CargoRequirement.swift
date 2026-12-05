@@ -334,6 +334,8 @@ enum CargoRequirementParser {
         if s.hasPrefix(".*") {
             // "X.*" -> wildcard with major only
             s = s.dropFirst(2)
+            // Tolerate a further wildcard segment, e.g. "X.*.*" (crate maps it to "X.*")
+            if s.hasPrefix(".*") { s = s.dropFirst(2) }
             if !s.isEmpty && s.first != "," { return nil }
             scanner = s
             return CargoComparator(op: .wildcard, major: major, minor: nil, patch: nil)
