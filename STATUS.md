@@ -1,9 +1,9 @@
 # Status
 
-- **Current milestone:** M4 (sorting and range-resolution helpers) — done
+- **Current milestone:** M5 (performance and safety) — done
 - **Last done:** M2 done — all 2241 node-semver range fixtures pass (expected-failures.txt shrunk to empty). Bare operators rejected (COMPARATOR regex fix); loose prerelease-only ranges parse (bare `-` → `["-"]`); loose prerelease numeric ids numberified. (Comparator.test true for empty value);
   baseline 45 -> 24 (2217 passing). Range-exclude option parsing fix (baseline 24 -> 23, 2218 passing). Hyphen-range fix (1440 -> 45) before that.
-- **Next step:** M5 (performance and safety)
+- **Next step:** M6 (documentation and 0.1.0)
 - **Blocked on:** nothing.
 
 ## M1 state (done)
@@ -37,6 +37,7 @@
 - Nothing yet.
 
 ## Log
+- 2026-12-05 M5: benchmark (1M parse ~2.85s, 100k ranges x 1k candidates ~0.12s), seeded fuzz test, quick mode in check.sh, docs/PERF.md.
 - 2026-12-05 M4: Sort.swift (VersionList + RangeResolver); 12 unit tests (sort/rsort/dedup/unique/maxSatisfying/minSatisfying/simplifyRange).
 - 2026-12-05 M3: cargo-semver fixtures (36 reqs / 86 match / 113 no-match, all passing); wildcard 'X.*.*' tolerated.
 
