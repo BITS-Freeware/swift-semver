@@ -8,6 +8,11 @@ let package = Package(
     ],
     targets: [
         .target(name: "SemVer", path: "Sources/SemVer"),
+        .executableTarget(
+            name: "Bench",
+            dependencies: ["SemVer"],
+            path: "Sources/Bench"
+        ),
         .testTarget(
             name: "SemVerTests",
             dependencies: ["SemVer"],
